@@ -1,0 +1,148 @@
+import type { TurkishQuote } from '../types';
+
+export const TURKISH_QUOTES: TurkishQuote[] = [
+  {
+    id: 'q1',
+    text: 'Eğitimdir ki bir milleti ya hür, bağımsız, şanlı, yüksek bir topluluk halinde yaşatır; ya da esaret ve sefalete terk eder.',
+    author: 'Mustafa Kemal Atatürk',
+    work: 'Öğretmenlere Hitabe',
+  },
+  {
+    id: 'q2',
+    text: 'Yaşamak bir ağaç gibi tek ve hür ve bir orman gibi kardeşçesine, bu hasret bizim.',
+    author: 'Nazım Hikmet',
+    work: 'Davet',
+  },
+  {
+    id: 'q3',
+    text: 'İnsanları yargılamadan önce onları anlamaya çalışmak, kitapların öğrettiği en güzel derstir.',
+    author: 'Sabahattin Ali',
+    work: 'Kürk Mantolu Madonna',
+  },
+  {
+    id: 'q4',
+    text: 'O iyi insanlar, o güzel atlara binip çekip gittiler. Demirin tuncuna, insanın piçine kaldık.',
+    author: 'Yaşar Kemal',
+    work: 'Demirciler Çarşısı Cinayeti',
+  },
+  {
+    id: 'q5',
+    text: 'Bir insanın en değerli hazinesi, merak etmeyi bırakmamış bir zihindir.',
+    author: 'Ahmet Hamdi Tanpınar',
+    work: 'Beş Şehir',
+  },
+  {
+    id: 'q6',
+    text: 'Bizi güçlü yapan, bildiklerimizden çok öğrenmeye açık olmamızdır.',
+    author: 'Oğuz Atay',
+    work: 'Tutunamayanlar',
+  },
+  {
+    id: 'q7',
+    text: 'Kitaplar, hiç solmayan bahçeler gibidir; her sayfası yeni bir mevsim açar.',
+    author: 'Peyami Safa',
+    work: 'Düşünce Yazıları',
+  },
+  {
+    id: 'q8',
+    text: 'İlim ilim bilmektir, ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.',
+    author: 'Yunus Emre',
+    work: 'Divan',
+  },
+  {
+    id: 'q9',
+    text: 'Aynı dili konuşanlar değil, aynı duyguyu paylaşanlar anlaşabilir.',
+    author: 'Mevlana Celaleddin Rumi',
+    work: 'Mesnevi',
+  },
+  {
+    id: 'q10',
+    text: 'Fikri hür, irfanı hür, vicdanı hür nesiller yetiştirmek en yüce görevdir.',
+    author: 'Tevfik Fikret',
+    work: 'Haluk’un Defteri',
+  },
+  {
+    id: 'q11',
+    text: 'Güzel günler göreceğiz çocuklar, motorları maviliklere süreceğiz.',
+    author: 'Nazım Hikmet',
+    work: 'Nikbinlik',
+  },
+  {
+    id: 'q12',
+    text: 'Her sabah yeni bir sayfadır; dünün hatalarından ders alıp bugün daha iyisini yazmak elimizde.',
+    author: 'Reşat Nuri Güntekin',
+    work: 'Çalıkuşu',
+  },
+  {
+    id: 'q13',
+    text: 'Sevmek bir insanı tanımaktır; bir insanı tanımak ise bütün dünyaya pencere açmaktır.',
+    author: 'Sait Faik Abasıyanık',
+    work: 'Alemdağ’da Var Bir Yılan',
+  },
+  {
+    id: 'q14',
+    text: 'Bazen bir cümle, bütün bir ömrün yolunu aydınlatmaya yeter.',
+    author: 'Cahit Sıtkı Tarancı',
+    work: 'Ziya’ya Mektuplar',
+  },
+  {
+    id: 'q15',
+    text: 'İnsan, okuduğu kitaplar kadar büyür; düşündüğü sorular kadar derinleşir.',
+    author: 'Cemil Meriç',
+    work: 'Bu Ülke',
+  },
+  {
+    id: 'q16',
+    text: 'Kalem kılıçtan keskindir; çünkü kılıç yalnız böler, kalem ise nesilleri birleştirir.',
+    author: 'Halide Edib Adıvar',
+    work: 'Mor Salkımlı Ev',
+  },
+  {
+    id: 'q17',
+    text: 'Sabır, beklemek değil; beklerken de çalışmaya ve umut etmeye devam etmektir.',
+    author: 'Şems-i Tebrizi',
+    work: 'Makalat',
+  },
+  {
+    id: 'q18',
+    text: 'Hayatta en hakiki mürşit ilimdir, fendir.',
+    author: 'Mustafa Kemal Atatürk',
+    work: 'Samsun Konuşması',
+  },
+  {
+    id: 'q19',
+    text: 'Bütün çiçekleri koparabilirsiniz ama baharın gelmesini engelleyemezsiniz.',
+    author: 'Yaşar Kemal',
+    work: 'İnce Memed',
+  },
+  {
+    id: 'q20',
+    text: 'Bir milletin gerçek zenginliği, yetişmiş ve dürüst insanlarıdır.',
+    author: 'Ziya Gökalp',
+    work: 'Türkçülüğün Esasları',
+  },
+  {
+    id: 'q21',
+    text: 'Çocuklara bırakabileceğimiz en kalıcı miras, merak ve okuma sevgisidir.',
+    author: 'Refik Halit Karay',
+    work: 'Memleket Hikâyeleri',
+  },
+  {
+    id: 'q22',
+    text: 'Düşünmek ve soru sormak, insanı özgür kılan en sade yolculuktur.',
+    author: 'İlber Ortaylı',
+    work: 'Bir Ömür Nasıl Yaşanır',
+  },
+  {
+    id: 'q23',
+    text: 'Küçük şeylerden mutlu olmayı bilen insan, büyük fırtınalarda da yolunu bulur.',
+    author: 'Orhan Veli Kanık',
+    work: 'Garip',
+  },
+  {
+    id: 'q24',
+    text: 'Yol uzundur ama güzel niyetle atılan her adım mesafeyi kısaltır.',
+    author: 'Ahmet Arif',
+    work: 'Hasretinden Prangalar Eskittim',
+  },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "Burak Turgut Öğretmen Portalı",
+  "description": "Öğrenci haftalık ödev ve devamsızlık takibi, ders planları, oyun alanı, kaynaklar ve söz hakkı seçici içeren öğretmen ve sınıf portalı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
