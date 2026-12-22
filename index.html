@@ -811,7 +811,9 @@
     .input:focus,
     .select:focus,
     .textarea:focus {
-      border-color: var(--crimson);
+      border-color: var(--teal);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(14, 124, 123, 0.18);
     }
 
     .checkbox-line {
@@ -1286,6 +1288,329 @@
 
     .drawer-backdrop.open {
       display: block;
+    }
+
+    /* Animated Top-Left Penguin Assistant (Pengu) */
+    .pengu-launcher {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      padding: 10px 11px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(158, 214, 213, 0.38);
+      background: linear-gradient(135deg, rgba(14, 124, 123, 0.38) 0%, rgba(25, 67, 105, 0.7) 100%);
+      color: #FFFFFF;
+      text-align: left;
+      transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+      box-shadow: 0 4px 12px rgba(10, 22, 40, 0.22);
+    }
+
+    .pengu-launcher:hover {
+      transform: translateY(-1px);
+      border-color: #9EE2DE;
+      box-shadow: 0 6px 16px rgba(10, 22, 40, 0.3);
+    }
+
+    .pengu-launcher-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .pengu-launcher-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .pengu-launcher-sub {
+      font-size: 12px;
+      color: #C7EFEA;
+      line-height: 1.25;
+    }
+
+    .pengu-avatar {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pengu-avatar-sm {
+      width: 34px;
+      height: 34px;
+    }
+
+    .pengu-avatar-lg {
+      width: 56px;
+      height: 56px;
+    }
+
+    .pengu-svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      animation: penguFloat 3.4s ease-in-out infinite;
+    }
+
+    .pengu-launcher:hover .pengu-svg,
+    .pengu-happy .pengu-svg {
+      animation: penguBounce 0.65s ease-in-out 2;
+    }
+
+    .pengu-wing-right {
+      transform-origin: 48px 37px;
+      animation: penguWave 3.2s ease-in-out infinite;
+    }
+
+    .pengu-launcher:hover .pengu-wing-right,
+    .pengu-happy .pengu-wing-right {
+      animation: penguWaveFast 0.45s ease-in-out infinite;
+    }
+
+    .pengu-eyes {
+      transform-origin: 32px 23px;
+      animation: penguBlink 4.6s infinite;
+    }
+
+    @keyframes penguFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      25% { transform: translateY(-2.5px) rotate(-2deg); }
+      75% { transform: translateY(-1.5px) rotate(2deg); }
+    }
+
+    @keyframes penguBounce {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      40% { transform: translateY(-5px) scale(1.05); }
+      70% { transform: translateY(1px) scale(0.98); }
+    }
+
+    @keyframes penguWave {
+      0%, 70%, 100% { transform: rotate(0deg); }
+      80% { transform: rotate(-22deg); }
+      90% { transform: rotate(6deg); }
+    }
+
+    @keyframes penguWaveFast {
+      0%, 100% { transform: rotate(-8deg); }
+      50% { transform: rotate(-34deg); }
+    }
+
+    @keyframes penguBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pengu-svg,
+      .pengu-wing-right,
+      .pengu-eyes {
+        animation: none;
+      }
+    }
+
+    /* Mobile topbar penguin button */
+    .pengu-mobile-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      padding: 2px;
+      border-radius: 999px;
+      border: 1px solid rgba(158, 214, 213, 0.5);
+      background: rgba(14, 124, 123, 0.35);
+      flex-shrink: 0;
+    }
+
+    /* Pengu Chat Popover */
+    .pengu-panel {
+      position: fixed;
+      top: 22px;
+      left: 268px;
+      width: 380px;
+      max-width: calc(100vw - 24px);
+      max-height: min(560px, calc(100vh - 44px));
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      box-shadow: 0 22px 48px rgba(16, 32, 56, 0.28);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 90;
+    }
+
+    .pengu-header {
+      background: linear-gradient(135deg, #142947 0%, #12616E 100%);
+      color: #FFFFFF;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .pengu-header-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .pengu-header-title {
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+
+    .pengu-header-sub {
+      font-size: 12px;
+      color: #BFEAE6;
+    }
+
+    .pengu-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .pengu-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .pengu-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: #F4F8FC;
+    }
+
+    .pengu-msg {
+      max-width: 88%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .pengu-msg-bot {
+      align-self: flex-start;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-top-left-radius: 4px;
+    }
+
+    .pengu-msg-user {
+      align-self: flex-end;
+      background: var(--navy);
+      color: #FFFFFF;
+      border-top-right-radius: 4px;
+    }
+
+    .pengu-msg-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .pengu-msg-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 9px;
+      border-radius: 6px;
+      border: 1px solid #B6E1DE;
+      background: var(--teal-soft);
+      color: #0B5E5D;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .pengu-msg-link:hover {
+      background: #D4F3F0;
+    }
+
+    .pengu-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 9px 12px 6px;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .pengu-chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .pengu-chip:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: #0B5E5D;
+    }
+
+    .pengu-form {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px 12px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .pengu-form .input {
+      flex: 1;
+      min-width: 0;
+    }
+
+    @media (max-width: 860px) {
+      .pengu-panel {
+        top: auto;
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+        width: auto;
+        max-height: 76vh;
+        box-shadow: 0 -10px 36px rgba(16, 32, 56, 0.30);
+      }
     }
 
     /* Responsive Breakpoints */
@@ -1839,7 +2164,17 @@
         quote: pickNextQuote(safeSessionGet(QUOTE_LAST_KEY)),
         toastTimer: null,
         clockTimer: null,
-        pendingPlanFile: null
+        pendingPlanFile: null,
+        penguOpen: false,
+        penguHappy: false,
+        penguHappyTimer: null,
+        penguMessages: [
+          {
+            role: 'bot',
+            text: 'Merhaba! Ben Pengu, sınıfınızın neşeli asistanıyım. 🐧\nÖdevler, oyunlar, saat dönüştürme, kesirler, ondalık sayılar, namaz bilgileri, Türkçe konuları veya basit matematik işlemleri hakkında bana istediğini sorabilirsin!',
+            links: []
+          }
+        ]
       };
 
       // Accurate Turkish Flag SVG (3:2 ratio, standard crescent & star)
@@ -1932,6 +2267,321 @@
         return found ? found.label : key;
       }
 
+      // Cute Animated Penguin SVG (Pengu)
+      function renderPenguinSvg() {
+        return (
+          '<svg class="pengu-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+          '<ellipse cx="25" cy="56" rx="6.5" ry="3.5" fill="#F59E0B"/>' +
+          '<ellipse cx="39" cy="56" rx="6.5" ry="3.5" fill="#F59E0B"/>' +
+          '<ellipse cx="32" cy="36" rx="18" ry="20" fill="#1E293B"/>' +
+          '<path d="M16 33 C11 36, 9 43, 13 46 C16 48, 19 44, 19 38 Z" fill="#0F172A"/>' +
+          '<g class="pengu-wing-right">' +
+          '<path d="M47 34 C53 29, 58 24, 56 31 C55 36, 51 41, 46 41 Z" fill="#0F172A"/>' +
+          '</g>' +
+          '<ellipse cx="32" cy="39" rx="12.5" ry="14.5" fill="#FFFFFF"/>' +
+          '<path d="M19 31 Q32 36 45 31 L46 35 Q32 40 18 35 Z" fill="#C8102E"/>' +
+          '<path d="M39 34 L43 44 L38 45 L36 36 Z" fill="#A00C24"/>' +
+          '<ellipse cx="32" cy="23" rx="14" ry="12.5" fill="#1E293B"/>' +
+          '<ellipse cx="26.5" cy="23.5" rx="5" ry="5.5" fill="#FFFFFF"/>' +
+          '<ellipse cx="37.5" cy="23.5" rx="5" ry="5.5" fill="#FFFFFF"/>' +
+          '<g class="pengu-eyes">' +
+          '<circle cx="27" cy="23.5" r="2.6" fill="#0F172A"/>' +
+          '<circle cx="37" cy="23.5" r="2.6" fill="#0F172A"/>' +
+          '<circle cx="28" cy="22.4" r="0.9" fill="#FFFFFF"/>' +
+          '<circle cx="38" cy="22.4" r="0.9" fill="#FFFFFF"/>' +
+          '</g>' +
+          '<ellipse cx="22.5" cy="27.5" rx="2.7" ry="1.6" fill="#FB7185" opacity="0.65"/>' +
+          '<ellipse cx="41.5" cy="27.5" rx="2.7" ry="1.6" fill="#FB7185" opacity="0.65"/>' +
+          '<path d="M27.5 26.5 Q32 32.5 36.5 26.5 Q32 25 27.5 26.5 Z" fill="#F59E0B"/>' +
+          '<ellipse cx="32" cy="11" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.16"/>' +
+          '</svg>'
+        );
+      }
+
+      // Safe Turkish educational & live-portal Q&A engine (zero eval, zero external API needed)
+      function trySolveSimpleMath(q) {
+        var cleaned = q.replace(/,/g, '.').replace(/×/g, '*').replace(/÷/g, '/').replace(/:/g, '/');
+        var match = cleaned.match(/(-?\d+(?:\.\d+)?)\s*([+\-*/xX])\s*(-?\d+(?:\.\d+)?)/);
+        if (!match) return null;
+        var a = parseFloat(match[1]);
+        var op = match[2].toLowerCase();
+        var b = parseFloat(match[3]);
+        if (!isFinite(a) || !isFinite(b)) return null;
+        var res, label;
+        if (op === '+') { res = a + b; label = 'toplama'; }
+        else if (op === '-') { res = a - b; label = 'çıkarma'; }
+        else if (op === '*' || op === 'x') { res = a * b; label = 'çarpma'; }
+        else if (op === '/') {
+          if (b === 0) return { text: 'Bir sayıyı sıfıra (0) bölemeyiz! Çünkü sıfır tane gruba paylaştırma yapılamaz. Başka bir sayı ile deneyebilirsin.', links: [] };
+          res = a / b;
+          label = 'bölme';
+        } else {
+          return null;
+        }
+        var formatted = Number.isInteger(res) ? String(res) : res.toFixed(4).replace(/\.?0+$/, '').replace('.', ',');
+        return {
+          text: 'Adım adım çözelim (' + label + ' işlemi):\n' + match[1].replace('.', ',') + ' ' + op + ' ' + match[3].replace('.', ',') + ' = ' + formatted + '\n\nAferin, soru sormaya devam edebilirsin!',
+          links: []
+        };
+      }
+
+      function trySolveTimeConversion(qLower) {
+        var m = qLower.match(/(\d+(?:[.,]\d+)?)\s*(saat|dakika|dk|saniye|sn|gün|gun)\s*(?:kaç|kac|nedir)?\s*(saat|dakika|dk|saniye|sn)/);
+        if (!m) return null;
+        var val = parseFloat(m[1].replace(',', '.'));
+        if (!isFinite(val)) return null;
+        var from = m[2] === 'dk' ? 'dakika' : m[2] === 'sn' ? 'saniye' : m[2] === 'gun' ? 'gün' : m[2];
+        var to = m[3] === 'dk' ? 'dakika' : m[3] === 'sn' ? 'saniye' : m[3];
+        var factor = 1;
+        var rule = '';
+        if (from === 'saat' && to === 'dakika') { factor = 60; rule = '1 saat = 60 dakikadır.'; }
+        else if (from === 'dakika' && to === 'saniye') { factor = 60; rule = '1 dakika = 60 saniyedir.'; }
+        else if (from === 'saat' && to === 'saniye') { factor = 3600; rule = '1 saat = 60 × 60 = 3600 saniyedir.'; }
+        else if (from === 'dakika' && to === 'saat') { factor = 1 / 60; rule = '60 dakika = 1 saattir, bu yüzden 60\'a böleriz.'; }
+        else if (from === 'saniye' && to === 'dakika') { factor = 1 / 60; rule = '60 saniye = 1 dakikadır, bu yüzden 60\'a böleriz.'; }
+        else if (from === 'gün' && to === 'saat') { factor = 24; rule = '1 gün = 24 saattir.'; }
+        else return null;
+        var ans = val * factor;
+        var ansStr = Number.isInteger(ans) ? String(ans) : ans.toFixed(2).replace(/\.?0+$/, '').replace('.', ',');
+        return {
+          text: rule + '\nBu yüzden ' + m[1] + ' ' + from + ' = ' + ansStr + ' ' + to + ' eder!\n\nPratik yapmak için Saat Dönüştürme Oyunu\'nu oynayabilirsin.',
+          links: [{ label: 'Saat Dönüştürme Oyunu', url: 'https://canvawebsitesi.my.canva.site/saat-d-n-t-rme-oyunu' }]
+        };
+      }
+
+      function answerPenguQuestion(rawQuestion) {
+        var q = String(rawQuestion || '').trim();
+        var l = q.toLocaleLowerCase('tr-TR');
+
+        if (!q) {
+          return { text: 'Bana bir soru yazarsan hemen yardımcı olurum! Örneğin "Bu haftaki ödevler neler?" diyebilirsin.', links: [] };
+        }
+
+        // 1. Live time conversion
+        var timeAns = trySolveTimeConversion(l);
+        if (timeAns) return timeAns;
+
+        // 2. Greetings & identity
+        if (/(merhaba|selam|günaydın|gunaydin|iyi günler|iyi akşamlar|nasılsın|naber|hey)/.test(l)) {
+          return { text: 'Merhaba! Çok iyiyim, bugün seninle yeni şeyler öğrenmek için sabırsızlanıyorum. Ödevler, ders konuları veya oyunlarla ilgili ne merak ediyorsun?', links: [] };
+        }
+        if (/(kimsin|adın ne|sen nesin|pengu)/.test(l)) {
+          return { text: 'Ben Pengu! Burak Turgut Öğretmen Portalı\'nın sevimli penguen asistanıyım. Öğrencilerin ödevleri takip etmesine, konuları anlamasına ve eğitici oyunları bulmasına yardım ediyorum.', links: [] };
+        }
+        if (/(teşekkür|tesekkur|sağ ol|sag ol|eyvallah|harikasın|süpersin)/.test(l)) {
+          return { text: 'Rica ederim! Her zaman buradayım. Başka bir sorun olursa çekinmeden yazabilirsin. Başarılar dilerim!', links: [] };
+        }
+
+        // 3. Live portal data queries
+        if (/(ödev|odev|teslim|takvim|bildirim)/.test(l)) {
+          if (state.data.homeworks.length === 0) {
+            return { text: 'Şu anda portalda kayıtlı bir ödev görünmüyor. Yeni ödev eklendiğinde Ödevler bölümünde görebilirsin.', links: [{ nav: 'odevler', label: 'Ödevler Sayfası' }] };
+          }
+          var hwLines = state.data.homeworks.slice(0, 4).map(function (h) {
+            return '• [' + h.subject + '] ' + h.title + ' — Son teslim: ' + formatTrDate(h.dueDate) + ' ' + h.dueTime;
+          }).join('\n');
+          return {
+            text: 'Şu anki güncel ödevler:\n' + hwLines + '\n\nBildirim almak için ödev kartındaki "Google Takvime Ekle" düğmesine tıklayabilirsin!',
+            links: [{ nav: 'odevler', label: 'Ödevler Sayfasına Git' }]
+          };
+        }
+
+        if (/(oyun|oyna|eğlence)/.test(l)) {
+          if (state.data.games.length === 0) {
+            return { text: 'Sol taraftaki Oyun Alanım henüz boş görünüyor. Öğretmeniniz yeni oyun eklediğinde burada listelenir.', links: [] };
+          }
+          var gLinks = state.data.games.slice(0, 4).map(function (g) {
+            return { label: g.name, url: g.url };
+          });
+          return {
+            text: 'Sol taraftaki Oyun Alanım bölümünde şu anda ' + state.data.games.length + ' eğitici oyun var! İstediğin oyuna aşağıdan hemen tıklayabilirsin:',
+            links: gLinks
+          };
+        }
+
+        if (/(ders plan|ne işleyeceğiz|konu ne|program)/.test(l)) {
+          var weekPlans = state.data.lessonPlans.filter(function (p) { return p.weekKey === state.selectedWeek; });
+          if (weekPlans.length === 0) {
+            return { text: 'Seçili hafta için henüz ders planı eklenmemiş. Farklı bir hafta seçerek Ders Planları menüsüne göz atabilirsin.', links: [{ nav: 'planlar', label: 'Ders Planları' }] };
+          }
+          return {
+            text: weekLabel(state.selectedWeek) + ' haftasının ders planları:\n' + weekPlans.map(function (p) { return '• ' + p.subject + ': ' + p.title; }).join('\n'),
+            links: [{ nav: 'planlar', label: 'Planları İncele' }]
+          };
+        }
+
+        if (/(duyuru|mesaj|kaynak|eba|hatırlatma)/.test(l)) {
+          var recent = state.data.resources.slice(0, 3);
+          return {
+            text: 'Paylaşılan son mesaj ve kaynaklar:\n' + recent.map(function (r) { return '• ' + r.title + ': ' + (r.content || r.url); }).join('\n'),
+            links: [{ nav: 'kaynaklar', label: 'Kaynaklar ve Mesajlar' }]
+          };
+        }
+
+        if (/(söz hakkı|parmak|kura|rastgele)/.test(l)) {
+          var raised = state.data.pickerStudents.filter(function (s) { return s.handRaised; }).length;
+          return {
+            text: 'Söz Hakkı havuzunda ' + state.data.pickerStudents.length + ' öğrenci bulunuyor ve şu an ' + raised + ' öğrenci parmak kaldırıyor. "Söz Hakkı Seç" düğmesiyle adil ve rastgele seçim yapabilirsiniz!',
+            links: [{ nav: 'soz', label: 'Söz Hakkı Sayfası' }]
+          };
+        }
+
+        if (/(saat kaç|saat nedir|bugün|tarih|günlerden)/.test(l)) {
+          var now = new Date();
+          var dt = '';
+          try {
+            dt = new Intl.DateTimeFormat('tr-TR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now);
+          } catch (e) { dt = now.toLocaleDateString(); }
+          return { text: 'Şu an saat ' + pad2(now.getHours()) + ':' + pad2(now.getMinutes()) + ':' + pad2(now.getSeconds()) + ' · ' + dt + '.\nSağ taraftaki canlı saatten de her an takip edebilirsin!', links: [] };
+        }
+
+        if (/(güzel söz|alıntı|kitap sözü|söz söyle|yazar)/.test(l)) {
+          var qt = TURKISH_QUOTES[Math.floor(Math.random() * TURKISH_QUOTES.length)];
+          return { text: '“' + qt.text + '”\n— ' + qt.author + (qt.work ? ' (' + qt.work + ')' : ''), links: [] };
+        }
+
+        if (/(devamsızlık|yoklama|yönetici|şifre|giriş)/.test(l)) {
+          return { text: 'Öğrenciler tüm ödevleri, oyunları, planları ve haftalık takip tablosunu salt okunur olarak görüntüleyebilir. Ekleme, düzenleme ve silme işlemleri ise sol menüdeki "Yönetici Girişi" üzerinden yalnızca öğretmen tarafından yapılır.', links: [{ nav: 'takip', label: 'Haftalık Takip' }] };
+        }
+
+        // 4. Math arithmetic solver
+        var mathAns = trySolveSimpleMath(q);
+        if (mathAns) return mathAns;
+
+        // 5. Educational subject knowledge
+        if (/(ondalık|virgüllü|virgullu)/.test(l)) {
+          return {
+            text: 'Ondalık sayılar, bir bütünün 10, 100 veya 1000 eş parçaya bölünmesiyle oluşan sayıların virgülle yazılmış hâlidir.\n\nÖrnekler:\n• 1/2 = 5/10 = 0,5 (sıfır tam onda beş)\n• 1/4 = 25/100 = 0,25 (sıfır tam yüzde yirmi beş)\n\nSıralama yaparken önce tam kısma, sonra onda birler ve yüzde birler basamağına bakarız!',
+            links: [{ label: 'Ondalık Sayılar Oyunu', url: 'https://canvawebsitesi.my.canva.site/ondal-k-say-lar-iki-ki-ilik-e-itim-oyunu' }]
+          };
+        }
+
+        if (/(kesir|payda|denk kesir)/.test(l)) {
+          return {
+            text: 'Kesir, bir bütünün eş parçalarından kaç tanesinin alındığını gösterir.\n• Üstteki sayı (Pay): Alınan parça\n• Alttaki sayı (Payda): Toplam eş parça\n\nDenk kesirler ise aynı büyüklüğü gösterir. Örneğin 1/2 ile 2/4 birbirine denktir çünkü ikisi de yarım demektir!',
+            links: []
+          };
+        }
+
+        if (/(saat dönüştür|zaman|dakika|saniye)/.test(l)) {
+          return {
+            text: 'Zaman dönüşümlerinde şu üç kuralı hatırlamak yeterlidir:\n• 1 saat = 60 dakika\n• 1 dakika = 60 saniye\n• 1 gün = 24 saat\n\nBana "3 saat kaç dakika?" gibi soru yazarsan hemen hesaplayıp açıklarım!',
+            links: [{ label: 'Saat Dönüştürme Oyunu', url: 'https://canvawebsitesi.my.canva.site/saat-d-n-t-rme-oyunu' }]
+          };
+        }
+
+        if (/(namaz|abdest|rükû|ruku|secde|kıyam|kiyam|iftitah)/.test(l)) {
+          return {
+            text: 'Namazın kılınışındaki temel adımlar kısaca şöyledir:\n1. Niyet edilir ve "Allahu Ekber" diyerek iftitah tekbiri alınır.\n2. Kıyamda (ayakta) Sübhaneke, Eûzü-Besmele, Fatiha ve bir sûre okunur.\n3. Rükûya eğilip "Sübhâne Rabbiye’l-azîm" denir.\n4. Secdeye gidip "Sübhâne Rabbiye’l-a’lâ" denir (iki kez).\n5. Son oturuşta Tahiyyat, Salli-Barik ve Rabbena duaları okunup sağa ve sola selam verilir.',
+            links: [{ label: 'Namazın Kılınışı Oyunu', url: 'https://canvawebsitesi.my.canva.site/namaz-n-k-l-n-e-itim-oyunu' }]
+          };
+        }
+
+        if (/(ana fikir|ana düşünce|paragraf)/.test(l)) {
+          return {
+            text: 'Ana fikir, yazarın bir metinde okura asıl vermek istediği mesajdır.\nBulmak için kendine şu soruyu sor: "Yazar bu metni en çok neyi öğretmek veya anlatmak için yazmış?" Genellikle giriş veya sonuç cümlelerinde ipucu saklıdır!',
+            links: []
+          };
+        }
+
+        if (/(sebep|neden|sonuç|sonuc)/.test(l)) {
+          return {
+            text: 'Sebep-sonuç cümlelerinde bir olayın gerçekleşme nedeni de belirtilir.\n"Çünkü, -dığı için, bu yüzden, olduğundan" gibi ifadeler ipucudur. Örnek: "Çok çalıştığı için (sebep) sınavda başarılı oldu (sonuç)."',
+            links: []
+          };
+        }
+
+        if (/(özne|yüklem|nesne)/.test(l)) {
+          return {
+            text: '• Yüklem: Cümlede yapılan işi, oluşu veya durumu bildirir.\n• Özne: İşi yapan kişiyi veya varlığı bulmak için yükleme "Kim? / Ne?" diye sorarız.\nÖrnek: "Ahmet kitap okudu." → Okudu (yüklem), Kim okudu? Ahmet (özne).',
+            links: []
+          };
+        }
+
+        if (/(çalış|ders çalış|odaklan|sınav|unutu|başarılı)/.test(l)) {
+          return {
+            text: 'Verimli çalışmanın 4 altın kuralı:\n1. 25 dakika dikkatle çalış, 5 dakika dinlen.\n2. Çalışırken masadan dikkat dağıtan eşyaları kaldır.\n3. Önemli bilgileri kendi cümlelerinle kısa notlara dök.\n4. Her gün düzenli kitap okuyarak anlama hızını geliştir. Sen yapabilirsin!',
+            links: []
+          };
+        }
+
+        // Smart default response
+        return {
+          text: 'Bunu güzel sordun! Şu konularda sana hemen net ve adım adım açıklama yapabilirim:\n• Güncel ödevler, oyunlar, ders planları ve duyurular\n• Saat dönüştürme (ör: "3 saat kaç dakika?")\n• Basit matematik işlemleri (ör: "45 * 4")\n• Kesirler, ondalık sayılar, namaz bilgileri ve Türkçe konuları\n\nAşağıdaki hazır sorulardan birine de tıklayabilirsin!',
+          links: []
+        };
+      }
+
+      function renderPenguPanel() {
+        if (!state.penguOpen) return '';
+        var msgsHtml = state.penguMessages.map(function (m) {
+          var cls = m.role === 'user' ? 'pengu-msg pengu-msg-user' : 'pengu-msg pengu-msg-bot';
+          var linksHtml = '';
+          if (m.links && m.links.length) {
+            linksHtml = '<div class="pengu-msg-links">' + m.links.map(function (lk) {
+              if (lk.nav) {
+                return '<button type="button" class="pengu-msg-link" data-pengu-nav="' + esc(lk.nav) + '">' + esc(lk.label) + '</button>';
+              }
+              return '<a class="pengu-msg-link" href="' + esc(lk.url) + '" target="_blank" rel="noopener noreferrer">' + esc(lk.label) + ' ' + ICONS.external + '</a>';
+            }).join('') + '</div>';
+          }
+          return '<div class="' + cls + '">' + esc(m.text) + linksHtml + '</div>';
+        }).join('');
+
+        var chips = [
+          'Bu haftaki ödevler?',
+          'Oyunlar neler?',
+          '2 saat kaç dakika?',
+          'Ondalık sayı nedir?'
+        ];
+
+        return (
+          '<section class="pengu-panel' + (state.penguHappy ? ' pengu-happy' : '') + '" role="dialog" aria-label="Pengu Asistan">' +
+          '<div class="pengu-header">' +
+          '<div class="pengu-header-info">' +
+          '<div class="pengu-avatar pengu-avatar-lg">' + renderPenguinSvg() + '</div>' +
+          '<div>' +
+          '<div class="pengu-header-title">Pengu Asistan</div>' +
+          '<div class="pengu-header-sub">Sorularına hemen cevap veririm</div>' +
+          '</div>' +
+          '</div>' +
+          '<button type="button" class="pengu-close" id="btn-pengu-close" aria-label="Asistanı kapat">&times;</button>' +
+          '</div>' +
+          '<div class="pengu-messages" id="pengu-messages">' + msgsHtml + '</div>' +
+          '<div class="pengu-chips">' +
+          chips.map(function (c) {
+            return '<button type="button" class="pengu-chip" data-pengu-chip="' + esc(c) + '">' + esc(c) + '</button>';
+          }).join('') +
+          '</div>' +
+          '<form class="pengu-form" id="form-pengu">' +
+          '<input class="input" id="pengu-input" type="text" placeholder="Bir soru yaz..." maxlength="240" autocomplete="off" />' +
+          '<button type="submit" class="btn btn-primary btn-sm">Sor</button>' +
+          '</form>' +
+          '</section>'
+        );
+      }
+
+      function sendPenguMessage(text) {
+        var clean = String(text || '').trim();
+        if (!clean) return;
+        state.penguMessages.push({ role: 'user', text: clean, links: [] });
+        var reply = answerPenguQuestion(clean);
+        state.penguMessages.push({ role: 'bot', text: reply.text, links: reply.links || [] });
+        if (state.penguMessages.length > 24) {
+          state.penguMessages = state.penguMessages.slice(state.penguMessages.length - 24);
+        }
+        state.penguHappy = true;
+        if (state.penguHappyTimer) clearTimeout(state.penguHappyTimer);
+        state.penguHappyTimer = setTimeout(function () {
+          state.penguHappy = false;
+        }, 1400);
+        render();
+        var box = document.getElementById('pengu-messages');
+        if (box) box.scrollTop = box.scrollHeight;
+        var inp = document.getElementById('pengu-input');
+        if (inp) inp.focus();
+      }
+
       // Render left sidebar
       function renderSidebarLeft() {
         var navItems = [
@@ -1976,7 +2626,7 @@
         var addGameForm = state.isAdmin
           ? (
             '<form id="form-add-game" class="sidebar-form">' +
-            '<div style="font-size:12.5px;font-weight:600;color:var(--ink);">Oyun Ekle</div>' +
+            '<div style="font-size:12.5px;font-weight:600;color:#FFFFFF;">Oyun Ekle</div>' +
             '<input class="input" id="game-name" type="text" placeholder="Oyun adı" maxlength="80" required />' +
             '<input class="input" id="game-url" type="text" placeholder="Oyun linki (https://...)" maxlength="400" required />' +
             '<button type="submit" class="btn btn-primary btn-sm">Oyunu Kaydet</button>' +
@@ -1986,6 +2636,13 @@
 
         return (
           '<aside class="sidebar-left' + (state.mobileMenuOpen ? ' open' : '') + '" aria-label="Ana menü ve oyun alanı">' +
+          '<button type="button" class="pengu-launcher' + (state.penguHappy ? ' pengu-happy' : '') + '" id="btn-pengu-toggle" aria-expanded="' + state.penguOpen + '" aria-label="Pengu Asistan ile soru sor">' +
+          '<span class="pengu-avatar">' + renderPenguinSvg() + '</span>' +
+          '<span class="pengu-launcher-text">' +
+          '<span class="pengu-launcher-title">Pengu Asistan</span>' +
+          '<span class="pengu-launcher-sub">Sorun mu var? Tıkla!</span>' +
+          '</span>' +
+          '</button>' +
           '<div class="brand-mark">' +
           '<div class="brand-mark-title">Burak Turgut</div>' +
           '<div class="brand-mark-sub">Öğretmen Portalı</div>' +
@@ -2591,8 +3248,13 @@
 
         root.innerHTML =
           '<header class="mobile-topbar">' +
+          '<div style="display:flex;align-items:center;gap:8px;min-width:0;">' +
           '<button type="button" class="icon-btn" id="btn-mobile-menu" aria-label="Menüyü aç">' + ICONS.menu + '</button>' +
+          '<button type="button" class="pengu-mobile-btn" id="btn-pengu-mobile" aria-label="Pengu Asistan">' +
+          '<span class="pengu-avatar pengu-avatar-sm">' + renderPenguinSvg() + '</span>' +
+          '</button>' +
           '<div class="mobile-brand">Burak Turgut Portalı</div>' +
+          '</div>' +
           '<button type="button" class="btn btn-sm" data-nav="admin">' + (state.isAdmin ? 'Yönetim' : 'Giriş') + '</button>' +
           '</header>' +
           '<div class="drawer-backdrop' + (state.mobileMenuOpen ? ' open' : '') + '" id="drawer-backdrop"></div>' +
@@ -2612,9 +3274,12 @@
           '</main>' +
           renderSidebarRight() +
           '</div>' +
+          renderPenguPanel() +
           '<div id="portal-toast" class="toast" role="status" aria-live="polite"></div>';
 
         updateClockHands();
+        var msgBox = document.getElementById('pengu-messages');
+        if (msgBox) msgBox.scrollTop = msgBox.scrollHeight;
         bindEvents();
       }
 
@@ -2683,6 +3348,58 @@
         if (backdrop) backdrop.addEventListener('click', function () {
           state.mobileMenuOpen = false;
           render();
+        });
+
+        // Pengu Assistant events
+        var penguToggle = document.getElementById('btn-pengu-toggle');
+        if (penguToggle) penguToggle.addEventListener('click', function () {
+          state.penguOpen = !state.penguOpen;
+          state.mobileMenuOpen = false;
+          render();
+          if (state.penguOpen) {
+            var pi = document.getElementById('pengu-input');
+            if (pi) pi.focus();
+          }
+        });
+
+        var penguMobBtn = document.getElementById('btn-pengu-mobile');
+        if (penguMobBtn) penguMobBtn.addEventListener('click', function () {
+          state.penguOpen = !state.penguOpen;
+          state.mobileMenuOpen = false;
+          render();
+          if (state.penguOpen) {
+            var pi2 = document.getElementById('pengu-input');
+            if (pi2) pi2.focus();
+          }
+        });
+
+        var penguClose = document.getElementById('btn-pengu-close');
+        if (penguClose) penguClose.addEventListener('click', function () {
+          state.penguOpen = false;
+          render();
+        });
+
+        var penguForm = document.getElementById('form-pengu');
+        if (penguForm) penguForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var inp = document.getElementById('pengu-input');
+          if (!inp) return;
+          sendPenguMessage(inp.value);
+        });
+
+        document.querySelectorAll('[data-pengu-chip]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            sendPenguMessage(btn.getAttribute('data-pengu-chip'));
+          });
+        });
+
+        document.querySelectorAll('[data-pengu-nav]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.activeView = btn.getAttribute('data-pengu-nav');
+            state.penguOpen = false;
+            state.mobileMenuOpen = false;
+            render();
+          });
         });
 
         // Quote refresh
