@@ -1681,6 +1681,557 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
+
+    /* Supabase Auth, Messaging, Homework Submissions & Monitoring */
+    .sb-banner {
+      padding: 10px 14px;
+      border-radius: 9px;
+      border: 1px solid #F2D39A;
+      background: #FFF9EB;
+      color: #6B4408;
+      font-size: 13px;
+      line-height: 1.45;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sb-banner-ok {
+      border-color: #B6E1DE;
+      background: var(--teal-soft);
+      color: #0B5E5D;
+    }
+
+    .auth-tabs {
+      display: inline-flex;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      width: fit-content;
+    }
+
+    .auth-tab {
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      padding: 8px 16px;
+      border-radius: 7px;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .auth-tab.active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .status-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .status-tag-active {
+      background: var(--teal-soft);
+      color: #0B5E5D;
+      border: 1px solid #B6E1DE;
+    }
+
+    .status-tag-expired {
+      background: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+
+    .status-tag-graded {
+      background: #EEF2FF;
+      color: #1E3A8A;
+      border: 1px solid #C7D2FE;
+    }
+
+    .file-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--navy);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .file-pill:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: #0B5E5D;
+    }
+
+    .file-pill svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .hw-sub-box {
+      border-top: 1px dashed var(--border-strong);
+      padding-top: 12px;
+      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hw-sub-item {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .hw-grade-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .msg-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .msg-card-mine {
+      border-color: #C7D2FE;
+      background: #F6F8FF;
+    }
+
+    .msg-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .msg-parties {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .msg-body {
+      font-size: 14px;
+      color: var(--ink);
+      white-space: pre-line;
+      word-break: break-word;
+      line-height: 1.5;
+    }
+
+    .student-chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .student-chip {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--navy);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .student-chip:hover {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: #0B5E5D;
+    }
+
+    .monitor-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    .monitor-table th,
+    .monitor-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .monitor-table th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .activity-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .activity-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--surface);
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+
+    .file-input-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 640px) {
+      .msg-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hw-grade-row .input {
+        width: 100%;
+      }
+    }
+
+    /* Full-Screen Welcome & Role Selection Gate */
+    .gate-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background-color: #EEF3F8;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(14, 124, 123, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 85%, rgba(200, 16, 46, 0.08), transparent 40%),
+        linear-gradient(rgba(16, 36, 61, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(16, 36, 61, 0.04) 1px, transparent 1px);
+      background-size: auto, auto, 32px 32px, 32px 32px;
+    }
+
+    .gate-shell {
+      width: 100%;
+      max-width: 740px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(16, 32, 56, 0.16);
+      overflow: hidden;
+    }
+
+    .gate-hero {
+      background: linear-gradient(135deg, #10243D 0%, #153459 52%, #0E6B6A 100%);
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(135deg, #10243D 0%, #153459 52%, #0E6B6A 100%);
+      background-size: 28px 28px, 28px 28px, auto;
+      padding: 28px 24px 24px;
+      text-align: center;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gate-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3.6vw, 33px);
+      font-weight: 700;
+      line-height: 1.18;
+      color: #FFFFFF;
+      letter-spacing: -0.01em;
+    }
+
+    .gate-subtitle {
+      margin: 0;
+      font-size: 14.5px;
+      color: #CFE9E8;
+    }
+
+    .gate-body {
+      padding: 26px 26px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .gate-choices {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .gate-choice-card {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 22px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--ink);
+      overflow: hidden;
+      transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .gate-choice-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(16, 32, 56, 0.11);
+    }
+
+    .gate-choice-student {
+      box-shadow: inset 0 3px 0 var(--teal);
+    }
+
+    .gate-choice-student:hover {
+      border-color: var(--teal);
+    }
+
+    .gate-choice-teacher {
+      box-shadow: inset 0 3px 0 var(--crimson);
+    }
+
+    .gate-choice-teacher:hover {
+      border-color: var(--crimson);
+    }
+
+    .gate-card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .gate-card-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .gate-choice-student .gate-card-icon {
+      background: var(--teal-soft);
+      color: var(--teal);
+    }
+
+    .gate-choice-teacher .gate-card-icon {
+      background: #FDF2F4;
+      color: var(--crimson);
+    }
+
+    .gate-card-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0;
+    }
+
+    .gate-card-desc {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      margin: 0;
+      flex: 1;
+    }
+
+    .gate-card-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      width: 100%;
+    }
+
+    .gate-choice-student .gate-card-cta {
+      background: var(--teal);
+      color: #FFFFFF;
+    }
+
+    .gate-choice-teacher .gate-card-cta {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .gate-form-wrap {
+      max-width: 440px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .gate-form-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .gate-quote {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .gate-quote em {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      color: var(--navy);
+    }
+
+    @media (max-width: 640px) {
+      .gate-body {
+        padding: 20px 16px 18px;
+      }
+      .gate-choices {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* TEMP_SQL_MODAL_START */
+    .sql-fab {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid #0E6B6A;
+      background: #10243D;
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(16, 32, 56, 0.25);
+      cursor: pointer;
+    }
+
+    .sql-fab:hover {
+      background: #0E6B6A;
+    }
+
+    .sql-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(16, 32, 56, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .sql-dialog {
+      width: 100%;
+      max-width: 820px;
+      max-height: 88vh;
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(16, 32, 56, 0.35);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .sql-dialog-head {
+      background: linear-gradient(135deg, #10243D 0%, #0E6B6A 100%);
+      color: #FFFFFF;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sql-dialog-body {
+      padding: 14px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .sql-textarea {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      max-height: 60vh;
+      padding: 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: #F4F7FB;
+      color: #10243D;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.45;
+      resize: vertical;
+    }
+    /* TEMP_SQL_MODAL_END */
   </style>
 </head>
 <body>
@@ -1694,6 +2245,1099 @@
     </noscript>
   </div>
 
+  <!-- TEMP_SQL_SOURCE_START -->
+  <script type="text/plain" id="supabase-sql-source">
+-- =====================================================================
+-- BURAK TURGUT ÖĞRETMEN PORTALI — SUPABASE VERİTABANI ŞEMASI VE GÜVENLİK
+-- =====================================================================
+-- Kurulum:
+--   1. Supabase Dashboard -> SQL Editor -> New Query
+--   2. Bu dosyanın tamamını yapıştırıp "Run" düğmesine basın.
+--   3. Tüm tablolar, şifreli yönetici hesabı, güvenlik kuralları (RLS)
+--      ve portal RPC fonksiyonları tek seferde kurulur.
+--
+-- Not: Yönetici hesabı güvenli bcrypt özetiyle (pgcrypto) oluşturulur.
+--      İlk girişten sonra Yönetim Paneli'nden şifrenizi güçlendirmeniz önerilir.
+-- =====================================================================
+
+CREATE EXTENSION IF NOT EXISTS pgcrypto WITH SCHEMA extensions;
+
+-- =====================================================================
+-- 1. TABLOLAR
+-- =====================================================================
+
+CREATE TABLE IF NOT EXISTS public.portal_users (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  username TEXT NOT NULL,
+  username_norm TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,
+  role TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('admin', 'student')),
+  total_active_seconds BIGINT NOT NULL DEFAULT 0,
+  last_seen_at TIMESTAMPTZ,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_sessions (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  token_hash TEXT NOT NULL UNIQUE,
+  expires_at TIMESTAMPTZ NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_files (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  owner_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  scope TEXT NOT NULL CHECK (scope IN ('message', 'homework', 'submission')),
+  file_name TEXT NOT NULL,
+  mime_type TEXT NOT NULL,
+  file_size INTEGER NOT NULL CHECK (file_size > 0 AND file_size <= 3145728),
+  content_base64 TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_messages (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  sender_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  recipient_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  body TEXT NOT NULL DEFAULT '',
+  file_id UUID REFERENCES public.portal_files(id) ON DELETE SET NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_homeworks (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  created_by UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  title TEXT NOT NULL,
+  subject TEXT NOT NULL,
+  description TEXT NOT NULL DEFAULT '',
+  file_id UUID REFERENCES public.portal_files(id) ON DELETE SET NULL,
+  deadline_at TIMESTAMPTZ,
+  is_active BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_homework_submissions (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  homework_id UUID NOT NULL REFERENCES public.portal_homeworks(id) ON DELETE CASCADE,
+  student_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  body TEXT NOT NULL DEFAULT '',
+  file_id UUID REFERENCES public.portal_files(id) ON DELETE SET NULL,
+  grade NUMERIC(5,2) CHECK (grade IS NULL OR (grade >= 0 AND grade <= 100)),
+  feedback TEXT NOT NULL DEFAULT '',
+  submitted_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  graded_at TIMESTAMPTZ,
+  UNIQUE (homework_id, student_id)
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_activity_logs (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID NOT NULL REFERENCES public.portal_users(id) ON DELETE CASCADE,
+  action_type TEXT NOT NULL,
+  target TEXT NOT NULL DEFAULT '',
+  detail TEXT NOT NULL DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS public.portal_state (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  data JSONB NOT NULL DEFAULT '{}'::jsonb,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- İndeksler
+CREATE INDEX IF NOT EXISTS idx_portal_sessions_user ON public.portal_sessions(user_id);
+CREATE INDEX IF NOT EXISTS idx_portal_sessions_exp ON public.portal_sessions(expires_at);
+CREATE INDEX IF NOT EXISTS idx_portal_messages_pair ON public.portal_messages(sender_id, recipient_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_portal_messages_rec ON public.portal_messages(recipient_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_portal_submissions_hw ON public.portal_homework_submissions(homework_id);
+CREATE INDEX IF NOT EXISTS idx_portal_submissions_st ON public.portal_homework_submissions(student_id);
+CREATE INDEX IF NOT EXISTS idx_portal_activity_user ON public.portal_activity_logs(user_id, created_at DESC);
+
+-- =====================================================================
+-- 2. ROW LEVEL SECURITY (RLS) — TÜM TABLOLAR DIŞ ERİŞİME KAPALI
+--    Verilere yalnızca oturum doğrulayan RPC fonksiyonları erişebilir.
+-- =====================================================================
+
+ALTER TABLE public.portal_users ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_sessions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_files ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_messages ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_homeworks ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_homework_submissions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_activity_logs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.portal_state ENABLE ROW LEVEL SECURITY;
+
+REVOKE ALL ON TABLE
+  public.portal_users,
+  public.portal_sessions,
+  public.portal_files,
+  public.portal_messages,
+  public.portal_homeworks,
+  public.portal_homework_submissions,
+  public.portal_activity_logs,
+  public.portal_state
+FROM anon, authenticated;
+
+-- =====================================================================
+-- 3. VARSAYILAN YÖNETİCİ HESABI VE PORTAL KAYDI
+--    Kullanıcı adı: burak | İlk şifre: 123456 (bcrypt ile özetlenir)
+-- =====================================================================
+
+INSERT INTO public.portal_users (username, username_norm, password_hash, role)
+VALUES (
+  'burak',
+  'burak',
+  extensions.crypt('123456', extensions.gen_salt('bf')),
+  'admin'
+)
+ON CONFLICT (username_norm) DO NOTHING;
+
+INSERT INTO public.portal_state (id, data)
+VALUES (1, '{}'::jsonb)
+ON CONFLICT (id) DO NOTHING;
+
+-- =====================================================================
+-- 4. YARDIMCI DOĞRULAMA FONKSİYONLARI (Dışa kapalı)
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public._portal_hash_token(p_token TEXT)
+RETURNS TEXT
+LANGUAGE sql
+IMMUTABLE
+SET search_path = public, extensions
+AS $$
+  SELECT encode(extensions.digest(COALESCE(p_token, ''), 'sha256'), 'hex');
+$$;
+
+CREATE OR REPLACE FUNCTION public._portal_require_user(p_token TEXT)
+RETURNS public.portal_users
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  IF p_token IS NULL OR length(trim(p_token)) < 20 THEN
+    RAISE EXCEPTION 'Oturum gerekli.';
+  END IF;
+
+  DELETE FROM public.portal_sessions WHERE expires_at < NOW();
+
+  SELECT u.*
+    INTO v_user
+  FROM public.portal_sessions s
+  JOIN public.portal_users u ON u.id = s.user_id
+  WHERE s.token_hash = public._portal_hash_token(p_token)
+    AND s.expires_at > NOW()
+  LIMIT 1;
+
+  IF v_user.id IS NULL THEN
+    RAISE EXCEPTION 'Oturum geçersiz veya süresi dolmuş.';
+  END IF;
+
+  RETURN v_user;
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public._portal_save_file(
+  p_owner_id UUID,
+  p_scope TEXT,
+  p_file_name TEXT,
+  p_mime_type TEXT,
+  p_file_base64 TEXT
+)
+RETURNS UUID
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_clean_name TEXT;
+  v_ext TEXT;
+  v_mime TEXT;
+  v_size INTEGER;
+  v_file_id UUID;
+  v_allowed_exts TEXT[] := ARRAY['pdf','png','jpg','jpeg','gif','webp','doc','docx','xls','xlsx','ppt','pptx','txt','csv','zip'];
+BEGIN
+  IF p_file_base64 IS NULL OR length(p_file_base64) = 0 THEN
+    RETURN NULL;
+  END IF;
+
+  v_clean_name := regexp_replace(COALESCE(trim(p_file_name), 'dosya'), '[/\\:*?"<>|]+', '_', 'g');
+  v_clean_name := left(v_clean_name, 140);
+  v_ext := lower(substring(v_clean_name FROM '\.([a-zA-Z0-9]+)$'));
+
+  IF v_ext IS NULL OR NOT (v_ext = ANY(v_allowed_exts)) THEN
+    RAISE EXCEPTION 'İzin verilmeyen dosya türü. Güvenli türler: pdf, png, jpg, doc, docx, xls, xlsx, ppt, pptx, txt, csv, zip.';
+  END IF;
+
+  -- Base64 yaklaşık bayt hesabı ve katı 3 MB sınırı
+  IF length(p_file_base64) > 4250000 THEN
+    RAISE EXCEPTION 'Dosya boyutu en fazla 3 MB olabilir.';
+  END IF;
+
+  v_size := GREATEST(1, floor(length(p_file_base64) * 0.75)::integer);
+  IF v_size > 3145728 THEN
+    RAISE EXCEPTION 'Dosya boyutu en fazla 3 MB olabilir.';
+  END IF;
+
+  v_mime := left(COALESCE(NULLIF(trim(p_mime_type), ''), 'application/octet-stream'), 120);
+  IF lower(v_mime) IN ('text/html', 'image/svg+xml', 'application/javascript', 'text/javascript') THEN
+    v_mime := 'application/octet-stream';
+  END IF;
+
+  INSERT INTO public.portal_files (owner_id, scope, file_name, mime_type, file_size, content_base64)
+  VALUES (p_owner_id, p_scope, v_clean_name, v_mime, v_size, p_file_base64)
+  RETURNING id INTO v_file_id;
+
+  RETURN v_file_id;
+END;
+$$;
+
+REVOKE ALL ON FUNCTION public._portal_hash_token(TEXT) FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public._portal_require_user(TEXT) FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON FUNCTION public._portal_save_file(UUID, TEXT, TEXT, TEXT, TEXT) FROM PUBLIC, anon, authenticated;
+
+-- =====================================================================
+-- 5. KİMLİK DOĞRULAMA RPC'LERİ (Yalnızca Kullanıcı Adı ve Parola)
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_register_student(
+  p_username TEXT,
+  p_password TEXT
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user TEXT;
+  v_norm TEXT;
+BEGIN
+  v_user := trim(COALESCE(p_username, ''));
+  v_norm := lower(v_user);
+
+  IF length(v_user) < 2 OR length(v_user) > 30 THEN
+    RAISE EXCEPTION 'Kullanıcı adı 2 ile 30 karakter arasında olmalıdır.';
+  END IF;
+
+  IF v_user ~ '\s' THEN
+    RAISE EXCEPTION 'Kullanıcı adı boşluk içeremez.';
+  END IF;
+
+  IF p_password IS NULL OR length(p_password) < 4 OR length(p_password) > 100 THEN
+    RAISE EXCEPTION 'Parola en az 4 karakter olmalıdır.';
+  END IF;
+
+  IF EXISTS (SELECT 1 FROM public.portal_users WHERE username_norm = v_norm) THEN
+    RAISE EXCEPTION 'Bu kullanıcı adı zaten alınmış. Farklı bir kullanıcı adı seçin.';
+  END IF;
+
+  INSERT INTO public.portal_users (username, username_norm, password_hash, role)
+  VALUES (v_user, v_norm, extensions.crypt(p_password, extensions.gen_salt('bf')), 'student');
+
+  RETURN jsonb_build_object(
+    'ok', true,
+    'username', v_user,
+    'message', 'Kayıt başarılı! Şimdi kullanıcı adı ve parolanızla giriş yapabilirsiniz.'
+  );
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_login(
+  p_username TEXT,
+  p_password TEXT
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_norm TEXT;
+  v_user public.portal_users;
+  v_token TEXT;
+  v_expires TIMESTAMPTZ;
+BEGIN
+  v_norm := lower(trim(COALESCE(p_username, '')));
+
+  SELECT *
+    INTO v_user
+  FROM public.portal_users
+  WHERE username_norm = v_norm
+  LIMIT 1;
+
+  IF v_user.id IS NULL OR v_user.password_hash <> extensions.crypt(COALESCE(p_password, ''), v_user.password_hash) THEN
+    RAISE EXCEPTION 'Kullanıcı adı veya parola hatalı.';
+  END IF;
+
+  v_token := encode(extensions.gen_random_bytes(32), 'hex');
+  v_expires := NOW() + INTERVAL '24 hours';
+
+  INSERT INTO public.portal_sessions (user_id, token_hash, expires_at)
+  VALUES (v_user.id, public._portal_hash_token(v_token), v_expires);
+
+  UPDATE public.portal_users SET last_seen_at = NOW() WHERE id = v_user.id;
+
+  INSERT INTO public.portal_activity_logs (user_id, action_type, target, detail)
+  VALUES (v_user.id, 'giris', v_user.role, 'Sisteme giriş yapıldı');
+
+  RETURN jsonb_build_object(
+    'token', v_token,
+    'expires_at', v_expires,
+    'user', jsonb_build_object(
+      'id', v_user.id,
+      'username', v_user.username,
+      'role', v_user.role,
+      'total_active_seconds', v_user.total_active_seconds
+    )
+  );
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_logout(p_token TEXT)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+BEGIN
+  IF p_token IS NOT NULL AND length(p_token) >= 20 THEN
+    DELETE FROM public.portal_sessions WHERE token_hash = public._portal_hash_token(p_token);
+  END IF;
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_change_password(
+  p_token TEXT,
+  p_new_password TEXT
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+
+  IF p_new_password IS NULL OR length(p_new_password) < 4 OR length(p_new_password) > 100 THEN
+    RAISE EXCEPTION 'Yeni parola en az 4 karakter olmalıdır.';
+  END IF;
+
+  UPDATE public.portal_users
+  SET password_hash = extensions.crypt(p_new_password, extensions.gen_salt('bf'))
+  WHERE id = v_user.id;
+
+  -- Diğer oturumları geçersiz kıl
+  DELETE FROM public.portal_sessions
+  WHERE user_id = v_user.id AND token_hash <> public._portal_hash_token(p_token);
+
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+-- =====================================================================
+-- 6. GENEL PORTAL VERİSİ (Oyunlar, Planlar, Kaynaklar, Takip, Söz Hakkı)
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_get_public_state()
+RETURNS JSONB
+LANGUAGE sql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+  SELECT jsonb_build_object(
+    'data', COALESCE((SELECT data FROM public.portal_state WHERE id = 1), '{}'::jsonb),
+    'teacher_username', COALESCE((SELECT username FROM public.portal_users WHERE role = 'admin' ORDER BY created_at ASC LIMIT 1), 'burak'),
+    'updated_at', (SELECT updated_at FROM public.portal_state WHERE id = 1)
+  );
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_save_state(
+  p_token TEXT,
+  p_data JSONB
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Bu işlem yalnızca yönetici (öğretmen) tarafından yapılabilir.';
+  END IF;
+
+  INSERT INTO public.portal_state (id, data, updated_at)
+  VALUES (1, COALESCE(p_data, '{}'::jsonb), NOW())
+  ON CONFLICT (id) DO UPDATE
+    SET data = EXCLUDED.data,
+        updated_at = NOW();
+
+  RETURN jsonb_build_object('ok', true, 'updated_at', NOW());
+END;
+$$;
+
+-- =====================================================================
+-- 7. ÖĞRENCİ AKTİF SÜRE VE TIKLAMA / ETKİNLİK TAKİBİ
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_heartbeat(
+  p_token TEXT,
+  p_seconds INTEGER DEFAULT 30
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_add INTEGER;
+  v_total BIGINT;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  v_add := LEAST(GREATEST(COALESCE(p_seconds, 30), 5), 120);
+
+  UPDATE public.portal_users
+  SET total_active_seconds = total_active_seconds + v_add,
+      last_seen_at = NOW()
+  WHERE id = v_user.id
+  RETURNING total_active_seconds INTO v_total;
+
+  RETURN jsonb_build_object('ok', true, 'total_active_seconds', v_total);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_log_activity(
+  p_token TEXT,
+  p_action_type TEXT,
+  p_target TEXT DEFAULT '',
+  p_detail TEXT DEFAULT ''
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+
+  INSERT INTO public.portal_activity_logs (user_id, action_type, target, detail)
+  VALUES (
+    v_user.id,
+    left(COALESCE(trim(p_action_type), 'etkinlik'), 60),
+    left(COALESCE(trim(p_target), ''), 160),
+    left(COALESCE(trim(p_detail), ''), 400)
+  );
+
+  UPDATE public.portal_users SET last_seen_at = NOW() WHERE id = v_user.id;
+
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+-- Yalnızca Öğretmen: Kayıtlı tüm öğrenciler, aktif süreleri, tıklama & ödev özetleri
+CREATE OR REPLACE FUNCTION public.portal_admin_get_students(p_token TEXT)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yetkisiz erişim.';
+  END IF;
+
+  RETURN COALESCE((
+    SELECT jsonb_agg(row_json ORDER BY created_at DESC)
+    FROM (
+      SELECT
+        u.created_at,
+        jsonb_build_object(
+          'id', u.id,
+          'username', u.username,
+          'created_at', u.created_at,
+          'last_seen_at', u.last_seen_at,
+          'total_active_seconds', u.total_active_seconds,
+          'activity_count', (SELECT count(*) FROM public.portal_activity_logs a WHERE a.user_id = u.id),
+          'message_count', (SELECT count(*) FROM public.portal_messages m WHERE m.sender_id = u.id OR m.recipient_id = u.id),
+          'submission_count', (SELECT count(*) FROM public.portal_homework_submissions s WHERE s.student_id = u.id)
+        ) AS row_json
+      FROM public.portal_users u
+      WHERE u.role = 'student'
+    ) t
+  ), '[]'::jsonb);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_admin_get_student_activity(
+  p_token TEXT,
+  p_student_id UUID DEFAULT NULL
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yetkisiz erişim.';
+  END IF;
+
+  RETURN COALESCE((
+    SELECT jsonb_agg(row_json ORDER BY created_at DESC)
+    FROM (
+      SELECT
+        a.created_at,
+        jsonb_build_object(
+          'id', a.id,
+          'user_id', a.user_id,
+          'username', u.username,
+          'action_type', a.action_type,
+          'target', a.target,
+          'detail', a.detail,
+          'created_at', a.created_at
+        ) AS row_json
+      FROM public.portal_activity_logs a
+      JOIN public.portal_users u ON u.id = a.user_id
+      WHERE (p_student_id IS NULL OR a.user_id = p_student_id)
+      ORDER BY a.created_at DESC
+      LIMIT 150
+    ) t
+  ), '[]'::jsonb);
+END;
+$$;
+
+-- =====================================================================
+-- 8. MESAJLAŞMA (Öğrenci<->Öğretmen, Öğrenci<->Öğrenci, Metin + Dosya)
+--    Öğrenciler arkadaş listesi göremez; tam kullanıcı adını yazmak zorundadır.
+--    Öğretmen tüm öğrencileri ve aralarındaki tüm mesajları görebilir.
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_send_message(
+  p_token TEXT,
+  p_recipient_username TEXT,
+  p_body TEXT DEFAULT '',
+  p_file_name TEXT DEFAULT NULL,
+  p_file_mime TEXT DEFAULT NULL,
+  p_file_base64 TEXT DEFAULT NULL
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_sender public.portal_users;
+  v_recipient public.portal_users;
+  v_clean_body TEXT;
+  v_file_id UUID;
+  v_msg_id UUID;
+BEGIN
+  v_sender := public._portal_require_user(p_token);
+  v_clean_body := trim(COALESCE(p_body, ''));
+
+  IF length(v_clean_body) = 0 AND (p_file_base64 IS NULL OR length(p_file_base64) = 0) THEN
+    RAISE EXCEPTION 'Lütfen bir mesaj yazın veya dosya ekleyin.';
+  END IF;
+
+  IF length(v_clean_body) > 4000 THEN
+    RAISE EXCEPTION 'Mesaj en fazla 4000 karakter olabilir.';
+  END IF;
+
+  SELECT *
+    INTO v_recipient
+  FROM public.portal_users
+  WHERE username_norm = lower(trim(COALESCE(p_recipient_username, '')))
+  LIMIT 1;
+
+  IF v_recipient.id IS NULL THEN
+    RAISE EXCEPTION 'Bu kullanıcı adına sahip bir kullanıcı bulunamadı.';
+  END IF;
+
+  IF v_recipient.id = v_sender.id THEN
+    RAISE EXCEPTION 'Kendinize mesaj gönderemezsiniz.';
+  END IF;
+
+  IF p_file_base64 IS NOT NULL AND length(p_file_base64) > 0 THEN
+    v_file_id := public._portal_save_file(v_sender.id, 'message', p_file_name, p_file_mime, p_file_base64);
+  END IF;
+
+  INSERT INTO public.portal_messages (sender_id, recipient_id, body, file_id)
+  VALUES (v_sender.id, v_recipient.id, v_clean_body, v_file_id)
+  RETURNING id INTO v_msg_id;
+
+  INSERT INTO public.portal_activity_logs (user_id, action_type, target, detail)
+  VALUES (
+    v_sender.id,
+    'mesaj_gonderme',
+    v_recipient.username,
+    CASE WHEN v_file_id IS NOT NULL THEN 'Dosyalı mesaj gönderildi' ELSE 'Metin mesajı gönderildi' END
+  );
+
+  RETURN jsonb_build_object(
+    'ok', true,
+    'id', v_msg_id,
+    'recipient', v_recipient.username
+  );
+END;
+$$;
+
+-- Kullanıcının kendi mesajları (Öğretmen ise tüm sistem mesajlarını görebilir)
+CREATE OR REPLACE FUNCTION public.portal_get_messages(
+  p_token TEXT,
+  p_scope TEXT DEFAULT 'mine' -- 'mine' | 'all' (yalnızca admin)
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_all BOOLEAN;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  v_all := (v_user.role = 'admin' AND p_scope = 'all');
+
+  RETURN COALESCE((
+    SELECT jsonb_agg(row_json ORDER BY created_at DESC)
+    FROM (
+      SELECT
+        m.created_at,
+        jsonb_build_object(
+          'id', m.id,
+          'sender_id', m.sender_id,
+          'sender_username', su.username,
+          'sender_role', su.role,
+          'recipient_id', m.recipient_id,
+          'recipient_username', ru.username,
+          'recipient_role', ru.role,
+          'body', m.body,
+          'file_id', m.file_id,
+          'file_name', f.file_name,
+          'file_size', f.file_size,
+          'file_mime', f.mime_type,
+          'created_at', m.created_at
+        ) AS row_json
+      FROM public.portal_messages m
+      JOIN public.portal_users su ON su.id = m.sender_id
+      JOIN public.portal_users ru ON ru.id = m.recipient_id
+      LEFT JOIN public.portal_files f ON f.id = m.file_id
+      WHERE v_all OR m.sender_id = v_user.id OR m.recipient_id = v_user.id
+      ORDER BY m.created_at DESC
+      LIMIT 300
+    ) t
+  ), '[]'::jsonb);
+END;
+$$;
+
+-- =====================================================================
+-- 9. DOSYALİ ÖDEV, ÖĞRENCİ TESLİMİ, NOTLANDIRMA VE ZAMAN KRİTERİ
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_create_homework(
+  p_token TEXT,
+  p_title TEXT,
+  p_subject TEXT,
+  p_description TEXT DEFAULT '',
+  p_deadline_at TIMESTAMPTZ DEFAULT NULL,
+  p_file_name TEXT DEFAULT NULL,
+  p_file_mime TEXT DEFAULT NULL,
+  p_file_base64 TEXT DEFAULT NULL
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_file_id UUID;
+  v_hw_id UUID;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yalnızca öğretmen ödev ekleyebilir.';
+  END IF;
+
+  IF trim(COALESCE(p_title, '')) = '' OR trim(COALESCE(p_subject, '')) = '' THEN
+    RAISE EXCEPTION 'Ödev başlığı ve ders alanı zorunludur.';
+  END IF;
+
+  IF p_file_base64 IS NOT NULL AND length(p_file_base64) > 0 THEN
+    v_file_id := public._portal_save_file(v_user.id, 'homework', p_file_name, p_file_mime, p_file_base64);
+  END IF;
+
+  INSERT INTO public.portal_homeworks (created_by, title, subject, description, file_id, deadline_at, is_active)
+  VALUES (
+    v_user.id,
+    left(trim(p_title), 140),
+    left(trim(p_subject), 60),
+    left(trim(COALESCE(p_description, '')), 2000),
+    v_file_id,
+    p_deadline_at,
+    TRUE
+  )
+  RETURNING id INTO v_hw_id;
+
+  RETURN jsonb_build_object('ok', true, 'id', v_hw_id);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_toggle_homework(
+  p_token TEXT,
+  p_homework_id UUID,
+  p_is_active BOOLEAN
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yalnızca öğretmen ödev durumunu değiştirebilir.';
+  END IF;
+
+  UPDATE public.portal_homeworks
+  SET is_active = COALESCE(p_is_active, TRUE)
+  WHERE id = p_homework_id;
+
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_delete_homework(
+  p_token TEXT,
+  p_homework_id UUID
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yalnızca öğretmen ödev silebilir.';
+  END IF;
+
+  DELETE FROM public.portal_homeworks WHERE id = p_homework_id;
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_get_homeworks(p_token TEXT DEFAULT NULL)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_has_user BOOLEAN := FALSE;
+BEGIN
+  IF p_token IS NOT NULL AND length(p_token) >= 20 THEN
+    BEGIN
+      v_user := public._portal_require_user(p_token);
+      v_has_user := TRUE;
+    EXCEPTION WHEN OTHERS THEN
+      v_has_user := FALSE;
+    END;
+  END IF;
+
+  RETURN COALESCE((
+    SELECT jsonb_agg(row_json ORDER BY created_at DESC)
+    FROM (
+      SELECT
+        h.created_at,
+        jsonb_build_object(
+          'id', h.id,
+          'title', h.title,
+          'subject', h.subject,
+          'description', h.description,
+          'file_id', h.file_id,
+          'file_name', f.file_name,
+          'file_size', f.file_size,
+          'deadline_at', h.deadline_at,
+          'is_active', h.is_active,
+          'is_expired', (h.deadline_at IS NOT NULL AND h.deadline_at < NOW()),
+          'effectively_active', (h.is_active AND (h.deadline_at IS NULL OR h.deadline_at >= NOW())),
+          'created_at', h.created_at,
+          'submission_count', CASE
+            WHEN v_has_user AND v_user.role = 'admin'
+            THEN (SELECT count(*) FROM public.portal_homework_submissions s WHERE s.homework_id = h.id)
+            ELSE NULL
+          END,
+          'my_submission', CASE
+            WHEN v_has_user AND v_user.role = 'student' THEN (
+              SELECT jsonb_build_object(
+                'id', s.id,
+                'body', s.body,
+                'file_id', s.file_id,
+                'file_name', sf.file_name,
+                'file_size', sf.file_size,
+                'grade', s.grade,
+                'feedback', s.feedback,
+                'submitted_at', s.submitted_at,
+                'graded_at', s.graded_at
+              )
+              FROM public.portal_homework_submissions s
+              LEFT JOIN public.portal_files sf ON sf.id = s.file_id
+              WHERE s.homework_id = h.id AND s.student_id = v_user.id
+              LIMIT 1
+            )
+            ELSE NULL
+          END
+        ) AS row_json
+      FROM public.portal_homeworks h
+      LEFT JOIN public.portal_files f ON f.id = h.file_id
+    ) t
+  ), '[]'::jsonb);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_submit_homework(
+  p_token TEXT,
+  p_homework_id UUID,
+  p_body TEXT DEFAULT '',
+  p_file_name TEXT DEFAULT NULL,
+  p_file_mime TEXT DEFAULT NULL,
+  p_file_base64 TEXT DEFAULT NULL
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_hw public.portal_homeworks;
+  v_clean_body TEXT;
+  v_file_id UUID;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'student' THEN
+    RAISE EXCEPTION 'Ödev teslimi öğrenci hesapları içindir.';
+  END IF;
+
+  SELECT * INTO v_hw FROM public.portal_homeworks WHERE id = p_homework_id LIMIT 1;
+  IF v_hw.id IS NULL THEN
+    RAISE EXCEPTION 'Ödev bulunamadı.';
+  END IF;
+
+  IF NOT v_hw.is_active OR (v_hw.deadline_at IS NOT NULL AND v_hw.deadline_at < NOW()) THEN
+    RAISE EXCEPTION 'Bu ödevin süresi dolmuş veya pasif hâle getirilmiş.';
+  END IF;
+
+  v_clean_body := left(trim(COALESCE(p_body, '')), 4000);
+  IF length(v_clean_body) = 0 AND (p_file_base64 IS NULL OR length(p_file_base64) = 0) THEN
+    RAISE EXCEPTION 'Ödev teslimi için metin yazın veya dosya yükleyin.';
+  END IF;
+
+  IF p_file_base64 IS NOT NULL AND length(p_file_base64) > 0 THEN
+    v_file_id := public._portal_save_file(v_user.id, 'submission', p_file_name, p_file_mime, p_file_base64);
+  END IF;
+
+  INSERT INTO public.portal_homework_submissions (homework_id, student_id, body, file_id, submitted_at)
+  VALUES (p_homework_id, v_user.id, v_clean_body, v_file_id, NOW())
+  ON CONFLICT (homework_id, student_id) DO UPDATE
+    SET body = EXCLUDED.body,
+        file_id = COALESCE(EXCLUDED.file_id, public.portal_homework_submissions.file_id),
+        submitted_at = NOW();
+
+  INSERT INTO public.portal_activity_logs (user_id, action_type, target, detail)
+  VALUES (
+    v_user.id,
+    'odev_teslim',
+    v_hw.title,
+    CASE WHEN v_file_id IS NOT NULL THEN 'Dosyalı ödev teslim edildi' ELSE 'Metin olarak ödev teslim edildi' END
+  );
+
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_admin_get_submissions(
+  p_token TEXT,
+  p_homework_id UUID
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yetkisiz erişim.';
+  END IF;
+
+  RETURN COALESCE((
+    SELECT jsonb_agg(row_json ORDER BY submitted_at DESC)
+    FROM (
+      SELECT
+        s.submitted_at,
+        jsonb_build_object(
+          'id', s.id,
+          'homework_id', s.homework_id,
+          'student_id', s.student_id,
+          'student_username', u.username,
+          'body', s.body,
+          'file_id', s.file_id,
+          'file_name', sf.file_name,
+          'file_size', sf.file_size,
+          'grade', s.grade,
+          'feedback', s.feedback,
+          'submitted_at', s.submitted_at,
+          'graded_at', s.graded_at
+        ) AS row_json
+      FROM public.portal_homework_submissions s
+      JOIN public.portal_users u ON u.id = s.student_id
+      LEFT JOIN public.portal_files sf ON sf.id = s.file_id
+      WHERE s.homework_id = p_homework_id
+    ) t
+  ), '[]'::jsonb);
+END;
+$$;
+
+CREATE OR REPLACE FUNCTION public.portal_admin_grade_submission(
+  p_token TEXT,
+  p_submission_id UUID,
+  p_grade NUMERIC,
+  p_feedback TEXT DEFAULT ''
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+  IF v_user.role <> 'admin' THEN
+    RAISE EXCEPTION 'Yalnızca öğretmen not verebilir.';
+  END IF;
+
+  IF p_grade IS NOT NULL AND (p_grade < 0 OR p_grade > 100) THEN
+    RAISE EXCEPTION 'Not 0 ile 100 arasında olmalıdır.';
+  END IF;
+
+  UPDATE public.portal_homework_submissions
+  SET grade = p_grade,
+      feedback = left(trim(COALESCE(p_feedback, '')), 1000),
+      graded_at = NOW()
+  WHERE id = p_submission_id;
+
+  RETURN jsonb_build_object('ok', true);
+END;
+$$;
+
+-- =====================================================================
+-- 10. YETKİ KONTROLLÜ DOSYA İNDİRME
+-- =====================================================================
+
+CREATE OR REPLACE FUNCTION public.portal_get_file(
+  p_token TEXT,
+  p_file_id UUID
+)
+RETURNS JSONB
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, extensions
+AS $$
+DECLARE
+  v_user public.portal_users;
+  v_file public.portal_files;
+  v_allowed BOOLEAN := FALSE;
+BEGIN
+  v_user := public._portal_require_user(p_token);
+
+  SELECT * INTO v_file FROM public.portal_files WHERE id = p_file_id LIMIT 1;
+  IF v_file.id IS NULL THEN
+    RAISE EXCEPTION 'Dosya bulunamadı.';
+  END IF;
+
+  -- Yönetici (öğretmen) veya dosya sahibi erişebilir
+  IF v_user.role = 'admin' OR v_file.owner_id = v_user.id THEN
+    v_allowed := TRUE;
+  -- Ödev dosyalarına giriş yapan her öğrenci erişebilir
+  ELSIF v_file.scope = 'homework' THEN
+    v_allowed := TRUE;
+  -- Mesaj dosyasına yalnızca gönderen veya alıcı erişebilir
+  ELSIF v_file.scope = 'message' AND EXISTS (
+    SELECT 1 FROM public.portal_messages m
+    WHERE m.file_id = v_file.id AND (m.sender_id = v_user.id OR m.recipient_id = v_user.id)
+  ) THEN
+    v_allowed := TRUE;
+  END IF;
+
+  IF NOT v_allowed THEN
+    RAISE EXCEPTION 'Bu dosyayı indirme yetkiniz yok.';
+  END IF;
+
+  RETURN jsonb_build_object(
+    'file_name', v_file.file_name,
+    'mime_type', v_file.mime_type,
+    'file_size', v_file.file_size,
+    'content_base64', v_file.content_base64
+  );
+END;
+$$;
+
+-- =====================================================================
+-- 11. RPC ÇALIŞTIRMA İZİNLERİ (anon / authenticated)
+-- =====================================================================
+
+GRANT EXECUTE ON FUNCTION public.portal_register_student(TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_login(TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_logout(TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_change_password(TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_get_public_state() TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_save_state(TEXT, JSONB) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_heartbeat(TEXT, INTEGER) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_log_activity(TEXT, TEXT, TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_admin_get_students(TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_admin_get_student_activity(TEXT, UUID) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_send_message(TEXT, TEXT, TEXT, TEXT, TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_get_messages(TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_create_homework(TEXT, TEXT, TEXT, TEXT, TIMESTAMPTZ, TEXT, TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_toggle_homework(TEXT, UUID, BOOLEAN) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_delete_homework(TEXT, UUID) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_get_homeworks(TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_submit_homework(TEXT, UUID, TEXT, TEXT, TEXT, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_admin_get_submissions(TEXT, UUID) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_admin_grade_submission(TEXT, UUID, NUMERIC, TEXT) TO anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.portal_get_file(TEXT, UUID) TO anon, authenticated;
+
+  </script>
+  <!-- TEMP_SQL_SOURCE_END -->
   <script>
     (function () {
       'use strict';
@@ -1702,6 +3346,12 @@
       var AUTH_STORAGE_KEY = 'burak_turgut_admin_v1';
       var QUOTE_LAST_KEY = 'burak_turgut_last_quote';
       var CURRENT_WEEK_KEY = '2026-W52';
+
+      // Supabase Project Configuration (Browser Anon Key — protected by RLS + SECURITY DEFINER RPC)
+      var SUPABASE_URL = 'https://coydrficokujsjvwqlfh.supabase.co';
+      var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNveWRyZmljb2t1anNqdndxbGZoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgxMzI1ODEsImV4cCI6MjExMzcwODU4MX0.GrAF6Xa5arrfSyiiIf3G7Uzu8GbCv4CdL_sjjXW34k8';
+      var MAX_FILE_BYTES = 3 * 1024 * 1024; // 3 MB
+      var ALLOWED_FILE_EXTS = ['pdf', 'png', 'jpg', 'jpeg', 'gif', 'webp', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'txt', 'csv', 'zip'];
 
       var WEEKS = [
         { key: '2026-W50', label: '7 – 11 Aralık 2026' },
@@ -2132,6 +3782,250 @@
 
       function saveData() {
         safeSet(STORAGE_KEY, JSON.stringify(state.data));
+        if (state.isAdmin && state.sessionToken && state.supabaseReady) {
+          sbRpc('portal_save_state', { p_token: state.sessionToken, p_data: state.data }).catch(function () {
+            showToast('Değişiklik yerel kaydedildi; veritabanına aktarılamadı.');
+          });
+        }
+      }
+
+      // Supabase RPC Client (zero external CDN dependencies)
+      function sbRpc(fnName, params) {
+        return fetch(SUPABASE_URL + '/rest/v1/rpc/' + encodeURIComponent(fnName), {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': SUPABASE_ANON_KEY,
+            'Authorization': 'Bearer ' + SUPABASE_ANON_KEY
+          },
+          body: JSON.stringify(params || {})
+        }).then(function (res) {
+          return res.text().then(function (raw) {
+            var data = null;
+            if (raw) {
+              try { data = JSON.parse(raw); } catch (e) { data = raw; }
+            }
+            if (!res.ok) {
+              var msg = (data && (data.message || data.error_description || data.hint)) || ('Sunucu hatası (' + res.status + ')');
+              var err = new Error(msg);
+              err.status = res.status;
+              throw err;
+            }
+            return data;
+          });
+        });
+      }
+
+      function formatBytes(bytes) {
+        var b = Number(bytes) || 0;
+        if (b < 1024) return b + ' B';
+        if (b < 1048576) return (b / 1024).toFixed(1).replace('.', ',') + ' KB';
+        return (b / 1048576).toFixed(2).replace('.', ',') + ' MB';
+      }
+
+      function formatDurationTr(totalSeconds) {
+        var s = Math.max(0, Math.floor(Number(totalSeconds) || 0));
+        if (s < 60) return s + ' sn';
+        var h = Math.floor(s / 3600);
+        var m = Math.floor((s % 3600) / 60);
+        if (h > 0) return h + ' sa ' + m + ' dk';
+        return m + ' dk';
+      }
+
+      function formatTrDateTime(iso) {
+        if (!iso) return '—';
+        var d = new Date(iso);
+        if (isNaN(d.getTime())) return '—';
+        return d.getDate() + ' ' + MONTHS_TR[d.getMonth()] + ' ' + d.getFullYear() + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+      }
+
+      function toIsoFromDateAndTime(dateStr, timeStr) {
+        if (!dateStr) return null;
+        var dt = new Date(dateStr + 'T' + (timeStr || '23:59') + ':00');
+        if (isNaN(dt.getTime())) return null;
+        return dt.toISOString();
+      }
+
+      function validateAndReadFile(file) {
+        return new Promise(function (resolve, reject) {
+          if (!file) { resolve(null); return; }
+          var name = String(file.name || 'dosya');
+          var dot = name.lastIndexOf('.');
+          var ext = dot >= 0 ? name.slice(dot + 1).toLowerCase() : '';
+          if (ALLOWED_FILE_EXTS.indexOf(ext) === -1) {
+            reject(new Error('İzin verilmeyen dosya türü. İzin verilenler: PDF, PNG, JPG, DOC/DOCX, XLS/XLSX, PPT/PPTX, TXT, CSV, ZIP.'));
+            return;
+          }
+          if (file.size <= 0 || file.size > MAX_FILE_BYTES) {
+            reject(new Error('Dosya boyutu en fazla 3 MB olabilir.'));
+            return;
+          }
+          var reader = new FileReader();
+          reader.onload = function () {
+            var res = String(reader.result || '');
+            var comma = res.indexOf(',');
+            var base64 = comma >= 0 ? res.slice(comma + 1) : res;
+            resolve({
+              name: name.slice(0, 140),
+              mime: file.type || 'application/octet-stream',
+              size: file.size,
+              base64: base64
+            });
+          };
+          reader.onerror = function () { reject(new Error('Dosya okunamadı.')); };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function downloadPortalFile(fileId, fallbackName) {
+        if (!state.sessionToken) {
+          showToast('Dosyayı indirmek için lütfen giriş yapın.');
+          return;
+        }
+        sbRpc('portal_get_file', { p_token: state.sessionToken, p_file_id: fileId })
+          .then(function (res) {
+            var bin = atob(res.content_base64 || '');
+            var bytes = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            var blob = new Blob([bytes], { type: res.mime_type || 'application/octet-stream' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = res.file_name || fallbackName || 'dosya';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+            if (state.currentUser && state.currentUser.role === 'student') {
+              logStudentActivity('dosya_indirme', res.file_name || fallbackName || 'Dosya', 'Dosya indirildi');
+            }
+          })
+          .catch(function (err) {
+            showToast(err.message || 'Dosya indirilemedi.');
+          });
+      }
+
+      function logStudentActivity(actionType, target, detail) {
+        if (!state.supabaseReady || !state.sessionToken || !state.currentUser || state.currentUser.role !== 'student') return;
+        sbRpc('portal_log_activity', {
+          p_token: state.sessionToken,
+          p_action_type: actionType,
+          p_target: target || '',
+          p_detail: detail || ''
+        }).catch(function () {});
+      }
+
+      function startHeartbeat() {
+        stopHeartbeat();
+        if (!state.sessionToken || !state.currentUser || state.currentUser.role !== 'student') return;
+        state.heartbeatTimer = setInterval(function () {
+          if (document.hidden || !state.sessionToken || !state.supabaseReady) return;
+          sbRpc('portal_heartbeat', { p_token: state.sessionToken, p_seconds: 30 })
+            .then(function (res) {
+              if (res && typeof res.total_active_seconds === 'number' && state.currentUser) {
+                state.currentUser.total_active_seconds = res.total_active_seconds;
+              }
+            })
+            .catch(function () {});
+        }, 30000);
+      }
+
+      function stopHeartbeat() {
+        if (state.heartbeatTimer) {
+          clearInterval(state.heartbeatTimer);
+          state.heartbeatTimer = null;
+        }
+      }
+
+      function loadPublicStateFromSupabase() {
+        state.supabaseLoading = true;
+        return sbRpc('portal_get_public_state', {})
+          .then(function (res) {
+            state.supabaseReady = true;
+            state.supabaseError = '';
+            if (res && res.teacher_username) state.teacherUsername = res.teacher_username;
+            if (res && res.data && typeof res.data === 'object' && Array.isArray(res.data.games) && res.data.games.length > 0) {
+              state.data = {
+                teacherName: res.data.teacherName || state.data.teacherName,
+                maskSurnames: typeof res.data.maskSurnames === 'boolean' ? res.data.maskSurnames : true,
+                games: res.data.games,
+                trackedStudents: Array.isArray(res.data.trackedStudents) ? res.data.trackedStudents : state.data.trackedStudents,
+                pickerStudents: Array.isArray(res.data.pickerStudents) ? res.data.pickerStudents : state.data.pickerStudents,
+                homeworks: Array.isArray(res.data.homeworks) ? res.data.homeworks : state.data.homeworks,
+                lessonPlans: Array.isArray(res.data.lessonPlans) ? res.data.lessonPlans : state.data.lessonPlans,
+                resources: Array.isArray(res.data.resources) ? res.data.resources : state.data.resources
+              };
+              safeSet(STORAGE_KEY, JSON.stringify(state.data));
+            }
+            return loadSupabaseHomeworks();
+          })
+          .catch(function (err) {
+            state.supabaseReady = false;
+            state.supabaseError = (err && err.message) ? err.message : 'Veritabanı şeması henüz kurulmadı.';
+          })
+          .finally(function () {
+            state.supabaseLoading = false;
+            render();
+          });
+      }
+
+      function loadSupabaseHomeworks() {
+        return sbRpc('portal_get_homeworks', { p_token: state.sessionToken || null })
+          .then(function (list) {
+            state.dbHomeworks = Array.isArray(list) ? list : [];
+          })
+          .catch(function () {});
+      }
+
+      function loadMessages() {
+        if (!state.sessionToken || !state.supabaseReady) return Promise.resolve();
+        var scope = (state.isAdmin && state.msgTab === 'all') ? 'all' : 'mine';
+        return sbRpc('portal_get_messages', { p_token: state.sessionToken, p_scope: scope })
+          .then(function (list) {
+            state.messages = Array.isArray(list) ? list : [];
+            render();
+          })
+          .catch(function (err) {
+            state.msgNotice = err.message || 'Mesajlar yüklenemedi.';
+            state.msgNoticeType = 'error';
+            render();
+          });
+      }
+
+      function loadAdminStudents() {
+        if (!state.isAdmin || !state.sessionToken || !state.supabaseReady) return Promise.resolve();
+        return sbRpc('portal_admin_get_students', { p_token: state.sessionToken })
+          .then(function (list) {
+            state.adminStudents = Array.isArray(list) ? list : [];
+            render();
+          })
+          .catch(function () {});
+      }
+
+      function loadAdminStudentActivity(studentId) {
+        if (!state.isAdmin || !state.sessionToken || !state.supabaseReady) return Promise.resolve();
+        state.selectedStudentId = studentId || null;
+        return sbRpc('portal_admin_get_student_activity', {
+          p_token: state.sessionToken,
+          p_student_id: studentId || null
+        }).then(function (list) {
+          state.adminActivity = Array.isArray(list) ? list : [];
+          render();
+        }).catch(function () {});
+      }
+
+      function loadHomeworkSubmissions(hwId) {
+        if (!state.isAdmin || !state.sessionToken || !hwId) return Promise.resolve();
+        state.expandedHwId = hwId;
+        return sbRpc('portal_admin_get_submissions', {
+          p_token: state.sessionToken,
+          p_homework_id: hwId
+        }).then(function (list) {
+          state.hwSubmissions[hwId] = Array.isArray(list) ? list : [];
+          render();
+        }).catch(function (err) {
+          showToast(err.message || 'Teslimler alınamadı.');
+        });
       }
 
       function pickNextQuote(previousId) {
@@ -2147,7 +4041,7 @@
       // Application State
       var state = {
         data: loadData(),
-        activeView: 'genel', // genel | takip | odevler | planlar | kaynaklar | soz | admin
+        activeView: 'genel', // genel | takip | odevler | planlar | kaynaklar | mesajlar | ogrenciler | soz | admin
         selectedWeek: CURRENT_WEEK_KEY,
         resourceFilter: 'tumu', // tumu | mesaj | kaynak | not
         onlyHandRaised: true,
@@ -2156,10 +4050,38 @@
         isRolling: false,
         pickerHistory: [],
         pickerMessage: '',
+        // Supabase Auth (session token kept strictly in JS memory)
+        supabaseReady: false,
+        supabaseLoading: true,
+        supabaseError: '',
+        teacherUsername: 'burak',
+        sessionToken: null,
+        currentUser: null, // { id, username, role, total_active_seconds }
+        entryRole: null, // null (role chooser) | 'student' | 'teacher'
+        authTab: 'login', // login | register
+        sqlModalOpen: false,
+        sqlCopied: false,
         isAdmin: false,
         adminUser: null,
         adminMessage: '',
         adminMessageType: '',
+        heartbeatTimer: null,
+        // Database Homeworks
+        dbHomeworks: [],
+        hwNotice: '',
+        hwNoticeType: '',
+        expandedHwId: null,
+        hwSubmissions: {},
+        // Messaging
+        msgTab: 'mine', // mine | all (admin only)
+        messages: [],
+        msgRecipient: '',
+        msgNotice: '',
+        msgNoticeType: '',
+        // Teacher Student Monitoring
+        adminStudents: [],
+        adminActivity: [],
+        selectedStudentId: null,
         mobileMenuOpen: false,
         quote: pickNextQuote(safeSessionGet(QUOTE_LAST_KEY)),
         toastTimer: null,
@@ -2216,7 +4138,11 @@
         menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
         refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>',
         pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="m12 17 0 5M5 17h14v-1.8a2 2 0 0 0-1.1-1.8L16 12V6a1 1 0 0 0 1-1V4H7v1a1 1 0 0 0 1 1v6l-1.9 1.4a2 2 0 0 0-1.1 1.8z"/></svg>',
-        download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>'
+        download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>',
+        message: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+        users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+        paperclip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>',
+        clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
       };
 
       function showToast(msg) {
@@ -2374,6 +4300,17 @@
 
         // 3. Live portal data queries
         if (/(ödev|odev|teslim|takvim|bildirim)/.test(l)) {
+          if (state.dbHomeworks && state.dbHomeworks.length > 0) {
+            var dbLines = state.dbHomeworks.slice(0, 4).map(function (h) {
+              var st = h.effectively_active ? 'Aktif' : 'Süresi Doldu/Pasif';
+              var dl = h.deadline_at ? (' — Son teslim: ' + formatTrDateTime(h.deadline_at)) : ' — Süresiz';
+              return '• [' + h.subject + '] ' + h.title + ' (' + st + ')' + dl;
+            }).join('\n');
+            return {
+              text: 'Güncel ödevler:\n' + dbLines + '\n\nAktif ödevlere metin veya dosya yükleyerek teslim edebilirsin!',
+              links: [{ nav: 'odevler', label: 'Ödevler Sayfasına Git' }]
+            };
+          }
           if (state.data.homeworks.length === 0) {
             return { text: 'Şu anda portalda kayıtlı bir ödev görünmüyor. Yeni ödev eklendiğinde Ödevler bölümünde görebilirsin.', links: [{ nav: 'odevler', label: 'Ödevler Sayfası' }] };
           }
@@ -2565,6 +4502,7 @@
         var clean = String(text || '').trim();
         if (!clean) return;
         state.penguMessages.push({ role: 'user', text: clean, links: [] });
+        logStudentActivity('pengu_soru', 'Pengu Asistan', clean.slice(0, 100));
         var reply = answerPenguQuestion(clean);
         state.penguMessages.push({ role: 'bot', text: reply.text, links: reply.links || [] });
         if (state.penguMessages.length > 24) {
@@ -2584,15 +4522,23 @@
 
       // Render left sidebar
       function renderSidebarLeft() {
+        var authLabel = state.isAdmin
+          ? 'Yönetim Paneli'
+          : (state.currentUser ? 'Hesabım' : 'Giriş / Kayıt');
+
         var navItems = [
           { id: 'genel', label: 'Genel Bakış', icon: ICONS.home },
           { id: 'takip', label: 'Haftalık Takip', icon: ICONS.table },
           { id: 'odevler', label: 'Ödevler', icon: ICONS.book },
           { id: 'planlar', label: 'Ders Planları', icon: ICONS.calendar },
           { id: 'kaynaklar', label: 'Kaynaklar ve Mesajlar', icon: ICONS.folder },
-          { id: 'soz', label: 'Söz Hakkı', icon: ICONS.hand },
-          { id: 'admin', label: state.isAdmin ? 'Yönetim Paneli' : 'Yönetici Girişi', icon: ICONS.shield }
+          { id: 'mesajlar', label: 'Mesajlar', icon: ICONS.message },
+          { id: 'soz', label: 'Söz Hakkı', icon: ICONS.hand }
         ];
+        if (state.isAdmin) {
+          navItems.push({ id: 'ogrenciler', label: 'Öğrenci Takibi', icon: ICONS.users });
+        }
+        navItems.push({ id: 'admin', label: authLabel, icon: ICONS.shield });
 
         var navHtml = navItems.map(function (item) {
           var activeCls = state.activeView === item.id ? ' active' : '';
@@ -2611,7 +4557,7 @@
           gamesHtml = '<div class="game-list">' + state.data.games.map(function (g) {
             return (
               '<div class="game-card">' +
-              '<a class="game-link" href="' + esc(g.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(g.name) + '">' +
+              '<a class="game-link" data-game-click="' + esc(g.name) + '" href="' + esc(g.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(g.name) + '">' +
               '<span class="game-link-name">' + esc(g.name) + '</span>' +
               ICONS.external +
               '</a>' +
@@ -2768,24 +4714,64 @@
             }).join('')
           : '<div class="empty-state">Henüz duyuru veya mesaj eklenmemiş.</div>';
 
-        var hwList = state.data.homeworks.slice(0, 3);
-        var hwHtml = hwList.length
-          ? hwList.map(function (hw) {
-              return (
-                '<article class="item-card">' +
-                '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>Son teslim: ' + esc(formatTrDate(hw.dueDate)) + ' ' + esc(hw.dueTime) + '</span></div>' +
-                '<h3 class="item-title">' + esc(hw.title) + '</h3>' +
-                (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
-                '<div class="item-footer">' +
-                '<a class="btn btn-primary btn-sm" href="' + esc(buildGoogleCalendarUrl(hw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>' +
-                '</div>' +
-                '</article>'
-              );
-            }).join('')
-          : '<div class="empty-state">Bu hafta için henüz ödev paylaşılmadı.</div>';
+        var dbList = state.dbHomeworks && state.dbHomeworks.length > 0 ? state.dbHomeworks.slice(0, 3) : null;
+        var hwHtml = '';
+        if (dbList) {
+          hwHtml = dbList.map(function (hw) {
+            var active = !!hw.effectively_active;
+            var dlText = hw.deadline_at ? ('Son teslim: ' + formatTrDateTime(hw.deadline_at)) : 'Süresiz ödev';
+            var calHtml = '';
+            if (hw.deadline_at) {
+              var dt = new Date(hw.deadline_at);
+              var calHw = {
+                title: hw.title,
+                subject: hw.subject,
+                description: hw.description,
+                dueDate: dt.getFullYear() + '-' + pad2(dt.getMonth() + 1) + '-' + pad2(dt.getDate()),
+                dueTime: pad2(dt.getHours()) + ':' + pad2(dt.getMinutes())
+              };
+              calHtml = '<a class="btn btn-primary btn-sm" data-cal-click="' + esc(hw.title) + '" href="' + esc(buildGoogleCalendarUrl(calHw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>';
+            }
+            return (
+              '<article class="item-card">' +
+              '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>' + esc(dlText) + '</span>' +
+              '<span class="status-tag ' + (active ? 'status-tag-active' : 'status-tag-expired') + '">' + (active ? 'Aktif' : 'Pasif / Süresi Doldu') + '</span>' +
+              '</div>' +
+              '<h3 class="item-title">' + esc(hw.title) + '</h3>' +
+              (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
+              '<div class="item-footer">' +
+              calHtml +
+              '<button type="button" class="btn btn-sm" data-nav="odevler">Ödev Detayı</button>' +
+              '</div>' +
+              '</article>'
+            );
+          }).join('');
+        } else {
+          var hwList = state.data.homeworks.slice(0, 3);
+          hwHtml = hwList.length
+            ? hwList.map(function (hw) {
+                return (
+                  '<article class="item-card">' +
+                  '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>Son teslim: ' + esc(formatTrDate(hw.dueDate)) + ' ' + esc(hw.dueTime) + '</span></div>' +
+                  '<h3 class="item-title">' + esc(hw.title) + '</h3>' +
+                  (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
+                  '<div class="item-footer">' +
+                  '<a class="btn btn-primary btn-sm" data-cal-click="' + esc(hw.title) + '" href="' + esc(buildGoogleCalendarUrl(hw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>' +
+                  '</div>' +
+                  '</article>'
+                );
+              }).join('')
+            : '<div class="empty-state">Bu hafta için henüz ödev paylaşılmadı.</div>';
+        }
+
+        var sbStrip = '';
+        if (!state.supabaseLoading && !state.supabaseReady) {
+          sbStrip = '<div class="sb-banner"><span>Supabase bağlantısı hazır; öğrenci girişi, mesajlaşma ve dosyalı ödevler için <strong>supabase_schema.sql</strong> dosyasını Supabase SQL Editor\'de çalıştırınız.</span></div>';
+        }
 
         return (
           '<div class="stack">' +
+          sbStrip +
           '<section class="summary-grid" aria-label="Sınıf özeti">' +
           '<div class="summary-item"><span class="summary-label">Takip Edilen Öğrenci</span><span class="summary-value">' + state.data.trackedStudents.length + '</span><span class="summary-hint">Haftalık liste</span></div>' +
           '<div class="summary-item"><span class="summary-label">Devam Oranı</span><span class="summary-value">%' + att.rate + '</span><span class="summary-hint">' + att.yokCount + ' yok · ' + att.izinliCount + ' izinli</span></div>' +
@@ -2898,48 +4884,183 @@
       }
 
       function renderHomeworkView() {
-        var addForm = state.isAdmin
-          ? (
-            '<form id="form-add-hw" class="panel stack">' +
-            '<h3 style="font-size:16px;font-weight:700;">Yeni Haftalık Ödev Ekle</h3>' +
-            '<div class="form-grid">' +
-            '<div class="field"><label for="hw-title">Ödev Başlığı</label><input class="input" id="hw-title" type="text" placeholder="Örn: Kesirler Çalışma Kağıdı" maxlength="120" required /></div>' +
-            '<div class="field"><label for="hw-subject">Ders</label><input class="input" id="hw-subject" type="text" placeholder="Örn: Matematik" maxlength="50" required /></div>' +
-            '<div class="field"><label for="hw-date">Son Teslim Tarihi</label><input class="input" id="hw-date" type="date" value="2026-12-25" required /></div>' +
-            '<div class="field"><label for="hw-time">Saat</label><input class="input" id="hw-time" type="time" value="18:00" required /></div>' +
-            '<div class="field form-full"><label for="hw-desc">Açıklama</label><textarea class="textarea" id="hw-desc" placeholder="Ödev yönergesini ve sayfa numaralarını yazınız..." maxlength="1000"></textarea></div>' +
-            '</div>' +
-            '<div><button type="submit" class="btn btn-primary">Ödevi Yayınla</button></div>' +
-            '</form>'
-          )
+        var noticeHtml = state.hwNotice
+          ? '<div class="notice ' + (state.hwNoticeType === 'error' ? 'notice-error' : 'notice-ok') + '">' + esc(state.hwNotice) + '</div>'
           : '';
 
-        var listHtml = state.data.homeworks.length
-          ? state.data.homeworks.map(function (hw) {
-              return (
-                '<article class="item-card">' +
-                '<div class="item-top">' +
-                '<div>' +
-                '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>Son teslim: ' + esc(formatTrDate(hw.dueDate)) + ' ' + esc(hw.dueTime) + '</span></div>' +
-                '<h3 class="item-title" style="margin-top:4px;">' + esc(hw.title) + '</h3>' +
-                '</div>' +
-                (state.isAdmin
-                  ? '<button type="button" class="btn-ghost-danger" data-del-hw="' + esc(hw.id) + '" aria-label="' + esc(hw.title) + ' ödevini sil">' + ICONS.trash + '</button>'
-                  : '') +
-                '</div>' +
-                (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
-                '<div class="item-footer">' +
-                '<span style="font-size:12.5px;color:var(--ink-muted);">Takviminize ekleyerek teslim öncesi bildirim alabilirsiniz.</span>' +
-                '<a class="btn btn-primary btn-sm" href="' + esc(buildGoogleCalendarUrl(hw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>' +
-                '</div>' +
-                '</article>'
-              );
-            }).join('')
-          : '<div class="empty-state">Henüz ödev eklenmedi.</div>';
+        var sbNotice = (!state.supabaseLoading && !state.supabaseReady)
+          ? '<div class="sb-banner"><span>Dosya yüklemeli ve öğrenci teslimli ödevler için <strong>supabase_schema.sql</strong> dosyasını Supabase SQL Editor\'de çalıştırınız.</span></div>'
+          : '';
+
+        var addForm = '';
+        if (state.isAdmin) {
+          addForm = (
+            '<form id="form-add-hw" class="panel stack">' +
+            '<h3 style="font-size:16px;font-weight:700;">Yeni Dosyalı / Süreli Ödev Gönder</h3>' +
+            '<div class="form-grid">' +
+            '<div class="field"><label for="hw-title">Ödev Başlığı</label><input class="input" id="hw-title" type="text" placeholder="Örn: Kesirler Çalışma Kağıdı" maxlength="140" required /></div>' +
+            '<div class="field"><label for="hw-subject">Ders</label><input class="input" id="hw-subject" type="text" placeholder="Örn: Matematik" maxlength="60" required /></div>' +
+            '<div class="field"><label for="hw-date">Son Teslim Tarihi (Opsiyonel)</label><input class="input" id="hw-date" type="date" /></div>' +
+            '<div class="field"><label for="hw-time">Son Teslim Saati</label><input class="input" id="hw-time" type="time" value="23:59" /></div>' +
+            '<div class="field form-full"><label for="hw-desc">Açıklama / Yönerge</label><textarea class="textarea" id="hw-desc" placeholder="Ödev açıklamasını yazınız..." maxlength="2000"></textarea></div>' +
+            '<div class="field form-full"><label for="hw-file">Ödev Dosyası Ekle (Opsiyonel — maks. 3 MB)</label>' +
+            '<div class="file-input-row"><input type="file" id="hw-file" accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.zip" />' +
+            '<span>PDF, resim, Word, Excel, PowerPoint, TXT, ZIP</span></div></div>' +
+            '</div>' +
+            '<div class="row-wrap"><button type="submit" class="btn btn-primary">Ödevi Yayınla</button>' +
+            '<span style="font-size:12.5px;color:var(--ink-muted);">Tarih girerseniz süre dolduğunda ödev otomatik pasif olur.</span></div>' +
+            '</form>'
+          );
+        }
+
+        var listHtml = '';
+        if (state.supabaseReady && state.dbHomeworks.length > 0) {
+          listHtml = state.dbHomeworks.map(function (hw) {
+            var active = !!hw.effectively_active;
+            var statusTag = active
+              ? '<span class="status-tag status-tag-active">Aktif</span>'
+              : (hw.is_expired
+                ? '<span class="status-tag status-tag-expired">Süresi Doldu (Pasif)</span>'
+                : '<span class="status-tag status-tag-expired">Pasif</span>');
+
+            var dlLabel = hw.deadline_at ? ('Son teslim: ' + formatTrDateTime(hw.deadline_at)) : 'Süresiz ödev';
+            var fileBtn = hw.file_id
+              ? '<button type="button" class="file-pill" data-download-file="' + esc(hw.file_id) + '" data-file-name="' + esc(hw.file_name || 'odev-dosyasi') + '">' + ICONS.paperclip + '<span>' + esc(hw.file_name || 'Ödev Dosyası') + ' (' + esc(formatBytes(hw.file_size)) + ')</span></button>'
+              : '';
+
+            var calHtml = '';
+            if (hw.deadline_at) {
+              var dt = new Date(hw.deadline_at);
+              var calHw = {
+                title: hw.title,
+                subject: hw.subject,
+                description: hw.description,
+                dueDate: dt.getFullYear() + '-' + pad2(dt.getMonth() + 1) + '-' + pad2(dt.getDate()),
+                dueTime: pad2(dt.getHours()) + ':' + pad2(dt.getMinutes())
+              };
+              calHtml = '<a class="btn btn-sm" data-cal-click="' + esc(hw.title) + '" href="' + esc(buildGoogleCalendarUrl(calHw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>';
+            }
+
+            var adminControls = '';
+            var adminSubsHtml = '';
+            if (state.isAdmin) {
+              adminControls =
+                '<div class="row-wrap">' +
+                '<button type="button" class="btn btn-sm" data-toggle-hw="' + esc(hw.id) + '" data-hw-next="' + (hw.is_active ? '0' : '1') + '">' + (hw.is_active ? 'Pasif Yap' : 'Aktif Yap') + '</button>' +
+                '<button type="button" class="btn btn-primary btn-sm" data-view-subs="' + esc(hw.id) + '">Teslimleri Gör (' + (hw.submission_count || 0) + ')</button>' +
+                '<button type="button" class="btn-ghost-danger" data-del-dbhw="' + esc(hw.id) + '" aria-label="' + esc(hw.title) + ' ödevini sil">' + ICONS.trash + '</button>' +
+                '</div>';
+
+              if (state.expandedHwId === hw.id) {
+                var subs = state.hwSubmissions[hw.id] || [];
+                adminSubsHtml = '<div class="hw-sub-box">' +
+                  '<div style="font-size:13.5px;font-weight:700;color:var(--navy);">Öğrenci Teslimleri (' + subs.length + ')</div>' +
+                  (subs.length === 0
+                    ? '<div style="font-size:13px;color:var(--ink-muted);">Henüz teslim yapan öğrenci yok.</div>'
+                    : subs.map(function (s) {
+                        return (
+                          '<div class="hw-sub-item">' +
+                          '<div class="msg-head">' +
+                          '<span class="msg-parties">@' + esc(s.student_username) + '</span>' +
+                          '<span>Teslim: ' + esc(formatTrDateTime(s.submitted_at)) +
+                          (s.grade !== null && s.grade !== undefined ? ' · <span class="status-tag status-tag-graded">Not: ' + esc(s.grade) + '</span>' : '') +
+                          '</span></div>' +
+                          (s.body ? '<div class="msg-body">' + esc(s.body) + '</div>' : '') +
+                          (s.file_id ? '<div><button type="button" class="file-pill" data-download-file="' + esc(s.file_id) + '" data-file-name="' + esc(s.file_name || 'teslim') + '">' + ICONS.paperclip + '<span>' + esc(s.file_name || 'Teslim Dosyası') + ' (' + esc(formatBytes(s.file_size)) + ')</span></button></div>' : '') +
+                          '<form class="hw-grade-row" data-grade-form="' + esc(s.id) + '" data-hw-id="' + esc(hw.id) + '">' +
+                          '<input class="input" type="number" name="grade" min="0" max="100" step="0.5" placeholder="Not (0-100)" value="' + (s.grade !== null && s.grade !== undefined ? esc(s.grade) : '') + '" style="width:120px;" />' +
+                          '<input class="input" type="text" name="feedback" placeholder="Değerlendirme / yorum..." maxlength="500" value="' + esc(s.feedback || '') + '" style="flex:1;min-width:180px;" />' +
+                          '<button type="submit" class="btn btn-primary btn-sm">Notu Kaydet</button>' +
+                          '</form>' +
+                          '</div>'
+                        );
+                      }).join('')) +
+                  '</div>';
+              }
+            }
+
+            var studentBox = '';
+            if (!state.isAdmin && state.currentUser && state.currentUser.role === 'student') {
+              var ms = hw.my_submission;
+              var mySubSummary = ms
+                ? (
+                  '<div class="hw-sub-item" style="border-color:#B6E1DE;background:var(--teal-soft);">' +
+                  '<div class="msg-head"><strong style="color:#0B5E5D;">Tesliminiz Kayıtlı</strong><span>' + esc(formatTrDateTime(ms.submitted_at)) + '</span></div>' +
+                  (ms.body ? '<div class="msg-body">' + esc(ms.body) + '</div>' : '') +
+                  (ms.file_id ? '<div><button type="button" class="file-pill" data-download-file="' + esc(ms.file_id) + '" data-file-name="' + esc(ms.file_name || 'teslim') + '">' + ICONS.paperclip + '<span>' + esc(ms.file_name || 'Teslim Dosyanız') + '</span></button></div>' : '') +
+                  (ms.grade !== null && ms.grade !== undefined
+                    ? '<div style="font-size:13.5px;color:#1E3A8A;font-weight:700;">Notunuz: ' + esc(ms.grade) + (ms.feedback ? ' — ' + esc(ms.feedback) : '') + '</div>'
+                    : '<div style="font-size:12.5px;color:var(--ink-muted);">Öğretmen henüz değerlendirme yapmadı.</div>') +
+                  '</div>'
+                )
+                : '';
+
+              var submitForm = active
+                ? (
+                  '<form class="stack" data-submit-hw="' + esc(hw.id) + '" style="gap:8px;">' +
+                  '<label style="font-size:13px;font-weight:600;color:var(--navy);">' + (ms ? 'Cevabını Güncelle' : 'Ödevi Teslim Et (Metin ve/veya Dosya)') + '</label>' +
+                  '<textarea class="textarea" name="body" placeholder="Cevabınızı buraya yazabilirsiniz..." maxlength="4000" style="min-height:68px;">' + (ms ? esc(ms.body || '') : '') + '</textarea>' +
+                  '<div class="file-input-row"><input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.zip" /><span>Maks. 3 MB</span></div>' +
+                  '<div><button type="submit" class="btn btn-primary btn-sm">' + (ms ? 'Teslimi Güncelle' : 'Ödevi Gönder') + '</button></div>' +
+                  '</form>'
+                )
+                : '<div class="notice notice-error" style="font-size:13px;">Bu ödevin süresi dolduğu veya pasif olduğu için yeni teslim kabul edilmiyor.</div>';
+
+              studentBox = '<div class="hw-sub-box">' + mySubSummary + submitForm + '</div>';
+            } else if (!state.currentUser && state.supabaseReady) {
+              studentBox = '<div class="hw-sub-box"><div style="font-size:13px;color:var(--ink-muted);">Ödev teslim etmek ve notunu görmek için <button type="button" class="btn btn-sm" data-nav="admin" style="margin-left:6px;">Giriş / Kayıt</button></div></div>';
+            }
+
+            return (
+              '<article class="item-card">' +
+              '<div class="item-top">' +
+              '<div>' +
+              '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>' + esc(dlLabel) + '</span>' + statusTag + '</div>' +
+              '<h3 class="item-title" style="margin-top:4px;">' + esc(hw.title) + '</h3>' +
+              '</div>' +
+              adminControls +
+              '</div>' +
+              (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
+              '<div class="item-footer">' + fileBtn + calHtml + '</div>' +
+              adminSubsHtml +
+              studentBox +
+              '</article>'
+            );
+          }).join('');
+        } else if (state.supabaseReady && state.dbHomeworks.length === 0) {
+          listHtml = '<div class="empty-state">Veritabanında henüz ödev yayınlanmadı.' + (state.isAdmin ? ' Yukarıdaki formdan dosya ekleyerek ilk ödevinizi gönderebilirsiniz.' : '') + '</div>';
+        } else {
+          listHtml = state.data.homeworks.length
+            ? state.data.homeworks.map(function (hw) {
+                return (
+                  '<article class="item-card">' +
+                  '<div class="item-top">' +
+                  '<div>' +
+                  '<div class="item-meta"><span>' + esc(hw.subject) + '</span><span>·</span><span>Son teslim: ' + esc(formatTrDate(hw.dueDate)) + ' ' + esc(hw.dueTime) + '</span></div>' +
+                  '<h3 class="item-title" style="margin-top:4px;">' + esc(hw.title) + '</h3>' +
+                  '</div>' +
+                  (state.isAdmin
+                    ? '<button type="button" class="btn-ghost-danger" data-del-hw="' + esc(hw.id) + '" aria-label="' + esc(hw.title) + ' ödevini sil">' + ICONS.trash + '</button>'
+                    : '') +
+                  '</div>' +
+                  (hw.description ? '<p class="item-body">' + esc(hw.description) + '</p>' : '') +
+                  '<div class="item-footer">' +
+                  '<span style="font-size:12.5px;color:var(--ink-muted);">Takviminize ekleyerek teslim öncesi bildirim alabilirsiniz.</span>' +
+                  '<a class="btn btn-primary btn-sm" href="' + esc(buildGoogleCalendarUrl(hw)) + '" target="_blank" rel="noopener noreferrer">' + ICONS.calendar + '<span>Google Takvime Ekle</span></a>' +
+                  '</div>' +
+                  '</article>'
+                );
+              }).join('')
+            : '<div class="empty-state">Henüz ödev eklenmedi.</div>';
+        }
 
         return (
           '<div class="stack">' +
-          '<div class="view-header"><div><h2 class="view-title">Haftalık Ödevler</h2><p class="view-subtitle">Tüm ödevleri tek tıkla Google Takviminize ekleyebilirsiniz</p></div></div>' +
+          '<div class="view-header"><div><h2 class="view-title">Ödevler ve Teslimler</h2><p class="view-subtitle">Dosyalı ödev paylaşımı, öğrenci teslimi, süreli aktiflik ve notlandırma</p></div>' +
+          (state.supabaseReady ? '<button type="button" class="btn btn-sm" id="btn-refresh-hw">' + ICONS.refresh + '<span>Yenile</span></button>' : '') +
+          '</div>' +
+          sbNotice +
+          noticeHtml +
           addForm +
           listHtml +
           '</div>'
@@ -3159,8 +5280,211 @@
         );
       }
 
+      // Messages View (Student <-> Teacher, Student <-> Student by exact username, Teacher monitors all)
+      function renderMessagesView() {
+        if (!state.supabaseReady) {
+          return (
+            '<div class="stack">' +
+            '<div class="view-header"><div><h2 class="view-title">Mesajlar</h2><p class="view-subtitle">Öğretmen ve öğrenciler arası metin ve dosya mesajlaşması</p></div></div>' +
+            '<div class="sb-banner"><span>Mesajlaşmayı etkinleştirmek için <strong>supabase_schema.sql</strong> dosyasını Supabase SQL Editor\'de çalıştırınız.</span></div>' +
+            '</div>'
+          );
+        }
+
+        if (!state.currentUser) {
+          return (
+            '<div class="stack" style="max-width:540px;">' +
+            '<div class="view-header"><div><h2 class="view-title">Mesajlar</h2><p class="view-subtitle">Öğretmeninizle veya kullanıcı adını bildiğiniz arkadaşınızla mesajlaşabilirsiniz.</p></div></div>' +
+            '<div class="panel stack">' +
+            '<p style="font-size:14px;color:var(--ink-secondary);">Mesaj göndermek ve gelen kutunuzu görmek için lütfen giriş yapınız. Hesabınız yoksa önce yalnızca kullanıcı adı ve parola belirleyerek kayıt olabilirsiniz.</p>' +
+            '<div><button type="button" class="btn btn-primary" data-nav="admin">Giriş Yap / Kayıt Ol</button></div>' +
+            '</div>' +
+            '</div>'
+          );
+        }
+
+        var noticeHtml = state.msgNotice
+          ? '<div class="notice ' + (state.msgNoticeType === 'error' ? 'notice-error' : 'notice-ok') + '">' + esc(state.msgNotice) + '</div>'
+          : '';
+
+        var quickRecipients = '';
+        if (state.isAdmin) {
+          quickRecipients = state.adminStudents.length
+            ? '<div class="stack" style="gap:6px;"><span style="font-size:12px;color:var(--ink-muted);font-weight:600;">Kayıtlı Öğrenciler (hızlı seç):</span><div class="student-chip-list">' +
+              state.adminStudents.map(function (st) {
+                return '<button type="button" class="student-chip" data-pick-recipient="' + esc(st.username) + '">@' + esc(st.username) + '</button>';
+              }).join('') +
+              '</div></div>'
+            : '<div style="font-size:12.5px;color:var(--ink-muted);">Henüz kayıtlı öğrenci bulunmuyor.</div>';
+        } else {
+          quickRecipients =
+            '<div class="row-wrap" style="gap:8px;">' +
+            '<button type="button" class="student-chip" data-pick-recipient="' + esc(state.teacherUsername) + '">Öğretmen (@' + esc(state.teacherUsername) + ')</button>' +
+            '<span style="font-size:12.5px;color:var(--ink-muted);">Arkadaşınıza yazmak için kullanıcı adını tam yazınız.</span>' +
+            '</div>';
+        }
+
+        var tabsHtml = state.isAdmin
+          ? (
+            '<div class="auth-tabs" role="tablist">' +
+            '<button type="button" class="auth-tab' + (state.msgTab === 'mine' ? ' active' : '') + '" data-msg-tab="mine">Bana Gelenler / Yazdıklarım</button>' +
+            '<button type="button" class="auth-tab' + (state.msgTab === 'all' ? ' active' : '') + '" data-msg-tab="all">Tüm Mesajlar (Öğrenci-Öğrenci Dahil)</button>' +
+            '</div>'
+          )
+          : '';
+
+        var listHtml = state.messages.length
+          ? state.messages.map(function (m) {
+              var mine = m.sender_id === state.currentUser.id;
+              var replyUser = mine ? m.recipient_username : m.sender_username;
+              var roleBadge = m.sender_role === 'admin' ? ' (Öğretmen)' : '';
+              var recRoleBadge = m.recipient_role === 'admin' ? ' (Öğretmen)' : '';
+              return (
+                '<article class="msg-card' + (mine ? ' msg-card-mine' : '') + '">' +
+                '<div class="msg-head">' +
+                '<span class="msg-parties">@' + esc(m.sender_username) + roleBadge + ' → @' + esc(m.recipient_username) + recRoleBadge + '</span>' +
+                '<div class="row-wrap" style="gap:8px;">' +
+                '<span>' + esc(formatTrDateTime(m.created_at)) + '</span>' +
+                '<button type="button" class="btn btn-sm" data-pick-recipient="' + esc(replyUser) + '" style="padding:3px 8px;font-size:12px;">Yanıtla</button>' +
+                '</div>' +
+                '</div>' +
+                (m.body ? '<div class="msg-body">' + esc(m.body) + '</div>' : '') +
+                (m.file_id
+                  ? '<div><button type="button" class="file-pill" data-download-file="' + esc(m.file_id) + '" data-file-name="' + esc(m.file_name || 'ek-dosya') + '">' + ICONS.paperclip + '<span>' + esc(m.file_name || 'Ek Dosya') + ' (' + esc(formatBytes(m.file_size)) + ')</span></button></div>'
+                  : '') +
+                '</article>'
+              );
+            }).join('')
+          : '<div class="empty-state">Henüz mesaj bulunmuyor.</div>';
+
+        return (
+          '<div class="stack">' +
+          '<div class="view-header"><div><h2 class="view-title">Mesajlar</h2><p class="view-subtitle">' +
+          (state.isAdmin ? 'Tüm öğrencilere yazabilir ve öğrenciler arası mesajları görebilirsiniz' : 'Öğretmeninizle veya kullanıcı adını bildiğiniz arkadaşınızla yazışın') +
+          '</p></div><button type="button" class="btn btn-sm" id="btn-refresh-msgs">' + ICONS.refresh + '<span>Yenile</span></button></div>' +
+          noticeHtml +
+          '<form id="form-send-msg" class="panel stack">' +
+          '<h3 style="font-size:15.5px;font-weight:700;">Yeni Mesaj Gönder (Metin ve/veya Dosya)</h3>' +
+          quickRecipients +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="msg-recipient">Alıcı Kullanıcı Adı</label><input class="input" id="msg-recipient" type="text" value="' + esc(state.msgRecipient) + '" placeholder="Tam kullanıcı adını yazınız" maxlength="30" required /></div>' +
+          '<div class="field"><label for="msg-file">Dosya Eki (Opsiyonel — maks. 3 MB)</label><input type="file" id="msg-file" accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.zip" /></div>' +
+          '<div class="field form-full"><label for="msg-body">Mesajınız</label><textarea class="textarea" id="msg-body" placeholder="Mesajınızı yazınız..." maxlength="4000"></textarea></div>' +
+          '</div>' +
+          '<div><button type="submit" class="btn btn-primary">Mesajı Gönder</button></div>' +
+          '</form>' +
+          tabsHtml +
+          '<div class="stack">' + listHtml + '</div>' +
+          '</div>'
+        );
+      }
+
+      // Teacher Student Tracking View (Registered users, active duration, clicks & logs)
+      function renderStudentsMonitorView() {
+        if (!state.isAdmin) {
+          return '<div class="notice notice-error">Bu sayfa yalnızca öğretmen (yönetici) yetkisine açıktır.</div>';
+        }
+
+        var totalSeconds = 0;
+        var totalActivities = 0;
+        var totalMessages = 0;
+        state.adminStudents.forEach(function (st) {
+          totalSeconds += Number(st.total_active_seconds || 0);
+          totalActivities += Number(st.activity_count || 0);
+          totalMessages += Number(st.message_count || 0);
+        });
+
+        var tableHtml = state.adminStudents.length
+          ? (
+            '<div style="overflow-x:auto;">' +
+            '<table class="monitor-table">' +
+            '<thead><tr>' +
+            '<th>Kullanıcı Adı</th>' +
+            '<th>Kayıt Tarihi</th>' +
+            '<th>Son Görülme</th>' +
+            '<th>Aktif Süre</th>' +
+            '<th>Tıklama / İşlem</th>' +
+            '<th>Mesaj</th>' +
+            '<th>Ödev</th>' +
+            '<th>İşlemler</th>' +
+            '</tr></thead><tbody>' +
+            state.adminStudents.map(function (st) {
+              var activeCls = state.selectedStudentId === st.id ? ' style="background:#F0F9FF;"' : '';
+              return (
+                '<tr' + activeCls + '>' +
+                '<td><strong>@' + esc(st.username) + '</strong></td>' +
+                '<td>' + esc(formatTrDateTime(st.created_at)) + '</td>' +
+                '<td>' + esc(formatTrDateTime(st.last_seen_at)) + '</td>' +
+                '<td><span class="status-tag status-tag-active">' + esc(formatDurationTr(st.total_active_seconds)) + '</span></td>' +
+                '<td>' + esc(st.activity_count || 0) + '</td>' +
+                '<td>' + esc(st.message_count || 0) + '</td>' +
+                '<td>' + esc(st.submission_count || 0) + '</td>' +
+                '<td><div class="row-wrap" style="gap:6px;">' +
+                '<button type="button" class="btn btn-sm" data-filter-activity="' + esc(st.id) + '">Hareketler</button>' +
+                '<button type="button" class="btn btn-primary btn-sm" data-msg-student="' + esc(st.username) + '">Mesaj</button>' +
+                '</div></td>' +
+                '</tr>'
+              );
+            }).join('') +
+            '</tbody></table></div>'
+          )
+          : '<div class="empty-state">Henüz kayıtlı öğrenci bulunmuyor. Öğrenciler "Giriş / Kayıt" ekranından sadece kullanıcı adı ve parola ile kayıt olabilir.</div>';
+
+        var selectedStudentObj = state.selectedStudentId
+          ? state.adminStudents.find(function (s) { return s.id === state.selectedStudentId; })
+          : null;
+
+        var actionLabels = {
+          giris: 'Giriş',
+          sayfa_goruntuleme: 'Sayfa Ziyareti',
+          oyun_tiklama: 'Oyun Tıklaması',
+          takvim_ekleme: 'Google Takvim',
+          dosya_indirme: 'Dosya İndirme',
+          pengu_soru: 'Pengu Soru',
+          mesaj_gonderme: 'Mesaj Gönderme',
+          odev_teslim: 'Ödev Teslimi'
+        };
+
+        var actHtml = state.adminActivity.length
+          ? '<div class="activity-list">' + state.adminActivity.map(function (a) {
+              return (
+                '<div class="activity-row">' +
+                '<div><strong>@' + esc(a.username) + '</strong> · <span style="color:var(--teal);font-weight:600;">' + esc(actionLabels[a.action_type] || a.action_type) + '</span>' +
+                (a.target ? ' — ' + esc(a.target) : '') +
+                (a.detail ? ' <span style="color:var(--ink-muted);">(' + esc(a.detail) + ')</span>' : '') +
+                '</div>' +
+                '<span style="font-size:12px;color:var(--ink-muted);white-space:nowrap;">' + esc(formatTrDateTime(a.created_at)) + '</span>' +
+                '</div>'
+              );
+            }).join('') + '</div>'
+          : '<div class="empty-state">Henüz kaydedilmiş tıklama veya hareket yok.</div>';
+
+        return (
+          '<div class="stack">' +
+          '<div class="view-header"><div><h2 class="view-title">Öğrenci Takibi ve Aktivite Kayıtları</h2><p class="view-subtitle">Sisteme kayıtlı tüm öğrencilerin aktif kalma süresi, tıklamaları ve mesaj sayıları</p></div>' +
+          '<button type="button" class="btn btn-sm" id="btn-refresh-students">' + ICONS.refresh + '<span>Yenile</span></button></div>' +
+          '<section class="summary-grid">' +
+          '<div class="summary-item"><span class="summary-label">Kayıtlı Öğrenci</span><span class="summary-value">' + state.adminStudents.length + '</span><span class="summary-hint">Veritabanında aktif</span></div>' +
+          '<div class="summary-item"><span class="summary-label">Toplam Aktif Süre</span><span class="summary-value">' + esc(formatDurationTr(totalSeconds)) + '</span><span class="summary-hint">Tüm öğrenciler</span></div>' +
+          '<div class="summary-item"><span class="summary-label">Toplam Tıklama / İşlem</span><span class="summary-value">' + totalActivities + '</span><span class="summary-hint">Kaydedilen hareket</span></div>' +
+          '<div class="summary-item"><span class="summary-label">Toplam Mesaj İlgisi</span><span class="summary-value">' + totalMessages + '</span><span class="summary-hint">Gelen + giden</span></div>' +
+          '</section>' +
+          '<section class="panel stack">' +
+          '<h3 style="font-size:16px;font-weight:700;">Kayıtlı Öğrenciler</h3>' +
+          tableHtml +
+          '</section>' +
+          '<section class="panel stack">' +
+          '<div class="row-wrap" style="justify-content:space-between;">' +
+          '<h3 style="font-size:16px;font-weight:700;">Tıklama ve Etkinlik Geçmişi' + (selectedStudentObj ? (' — @' + esc(selectedStudentObj.username)) : ' (Tümü)') + '</h3>' +
+          (state.selectedStudentId ? '<button type="button" class="btn btn-sm" data-filter-activity="">Tüm Öğrenciler</button>' : '') +
+          '</div>' +
+          actHtml +
+          '</section>' +
+          '</div>'
+        );
+      }
+
       function renderAdminView() {
-        var cred = loadAdminCred();
         var msgHtml = state.adminMessage
           ? '<div class="notice ' + (state.adminMessageType === 'error' ? 'notice-error' : 'notice-ok') + '">' + esc(state.adminMessage) + '</div>'
           : '';
@@ -3168,19 +5492,27 @@
         if (state.isAdmin) {
           return (
             '<div class="stack">' +
-            '<div class="view-header"><div><h2 class="view-title">Yönetim Paneli</h2><p class="view-subtitle">Oturum açık: ' + esc(state.adminUser || 'Yönetici') + '</p></div>' +
+            '<div class="view-header"><div><h2 class="view-title">Yönetim Paneli</h2><p class="view-subtitle">Öğretmen oturumu açık: @' + esc(state.adminUser || 'burak') + '</p></div>' +
             '<button type="button" class="btn btn-danger btn-sm" id="btn-admin-logout">Çıkış Yap</button></div>' +
             msgHtml +
+            '<div class="sb-banner sb-banner-ok"><span>Supabase veritabanı bağlantısı aktif. Öğrenciler, mesajlar, dosyalı ödevler ve aktivite kayıtları bulutta saklanıyor.</span></div>' +
+            '<section class="panel stack">' +
+            '<h3 style="font-size:16px;font-weight:700;">Hızlı Öğretmen Araçları</h3>' +
+            '<div class="row-wrap">' +
+            '<button type="button" class="btn btn-primary btn-sm" data-nav="ogrenciler">' + ICONS.users + '<span>Öğrenci Takibi</span></button>' +
+            '<button type="button" class="btn btn-sm" data-nav="mesajlar">' + ICONS.message + '<span>Tüm Mesajlar</span></button>' +
+            '<button type="button" class="btn btn-sm" data-nav="odevler">' + ICONS.book + '<span>Ödevler ve Notlandırma</span></button>' +
+            '</div>' +
+            '</section>' +
             '<section class="panel stack">' +
             '<h3 style="font-size:16px;font-weight:700;">Gizlilik ve Görünüm</h3>' +
             '<div class="row-wrap" style="justify-content:space-between;">' +
-            '<div style="font-size:14px;color:var(--ink-secondary);">Öğrenci soyisimleri herkese açık görünümlerde otomatik gizlenir.</div>' +
+            '<div style="font-size:14px;color:var(--ink-secondary);">Haftalık takip listesindeki öğrenci soyisimleri herkese açık görünümlerde otomatik gizlenir.</div>' +
             '<button type="button" class="btn btn-sm" id="btn-toggle-mask">' + (state.data.maskSurnames ? 'Yönetici İçin Soyisimleri Göster' : 'Soyisimleri Gizle') + '</button>' +
             '</div>' +
             '</section>' +
             '<section class="panel stack">' +
-            '<h3 style="font-size:16px;font-weight:700;">Veri Yedeği (GitHub ve Tarayıcı İçin)</h3>' +
-            '<p style="font-size:13.5px;color:var(--ink-secondary);">Eklediğiniz oyun, öğrenci, ödev, ders planı ve mesajları JSON dosyası olarak yedekleyebilir veya başka bir cihaza aktarabilirsiniz.</p>' +
+            '<h3 style="font-size:16px;font-weight:700;">Veri Yedeği (JSON)</h3>' +
             '<div class="row-wrap">' +
             '<button type="button" class="btn btn-sm" id="btn-export-json">' + ICONS.download + '<span>Verileri Dışa Aktar (.json)</span></button>' +
             '<label class="btn btn-sm" style="cursor:pointer;">Yedek İçe Aktar<input type="file" id="input-import-json" accept=".json" style="display:none;" /></label>' +
@@ -3188,27 +5520,64 @@
             '</div>' +
             '</section>' +
             '<section class="panel stack">' +
-            '<h3 style="font-size:16px;font-weight:700;">Yönetici Bilgilerini Güncelle</h3>' +
-            '<form id="form-change-cred" class="form-grid">' +
-            '<div class="field"><label for="new-adm-user">Yeni Kullanıcı Adı</label><input class="input" id="new-adm-user" type="text" value="' + esc(state.adminUser || '') + '" required minlength="2" maxlength="40" /></div>' +
-            '<div class="field"><label for="new-adm-pass">Yeni Şifre</label><input class="input" id="new-adm-pass" type="password" placeholder="En az 4 karakter" required minlength="4" maxlength="80" /></div>' +
-            '<div class="form-full"><button type="submit" class="btn btn-primary btn-sm">Bilgileri Güncelle</button></div>' +
+            '<h3 style="font-size:16px;font-weight:700;">Yönetici Parolasını Değiştir</h3>' +
+            '<form id="form-change-cred" class="row-wrap" style="align-items:flex-end;">' +
+            '<div class="field" style="flex:1;min-width:220px;"><label for="new-adm-pass">Yeni Parola</label><input class="input" id="new-adm-pass" type="password" placeholder="En az 4 karakter" autocomplete="new-password" required minlength="4" maxlength="100" /></div>' +
+            '<button type="submit" class="btn btn-primary btn-sm">Parolayı Güncelle</button>' +
             '</form>' +
             '</section>' +
             '</div>'
           );
         }
 
-        if (!cred) {
+        if (state.currentUser && state.currentUser.role === 'student') {
           return (
-            '<div class="stack" style="max-width:540px;">' +
-            '<div class="view-header"><div><h2 class="view-title">İlk Kurulum — Yönetici Girişi</h2><p class="view-subtitle">Bu tarayıcıda ilk kez öğretmen yönetici hesabınızı oluşturunuz.</p></div></div>' +
+            '<div class="stack" style="max-width:560px;">' +
+            '<div class="view-header"><div><h2 class="view-title">Öğrenci Hesabım</h2><p class="view-subtitle">Oturum açık: @' + esc(state.currentUser.username) + ' · Salt Okunur Portal Görünümü</p></div>' +
+            '<button type="button" class="btn btn-danger btn-sm" id="btn-admin-logout">Çıkış Yap</button></div>' +
             msgHtml +
-            '<form id="form-admin-setup" class="panel stack">' +
-            '<p style="font-size:13.5px;color:var(--ink-secondary);">Belirlediğiniz kullanıcı adı ve şifre yalnızca bu tarayıcıda şifrelenerek saklanır. GitHub üzerinde herkese açık paylaşıldığında, ziyaretçiler verilerinizi yalnızca salt okunur olarak görüntüler.</p>' +
-            '<div class="field"><label for="setup-user">Yönetici Kullanıcı Adı</label><input class="input" id="setup-user" type="text" placeholder="Kullanıcı adınızı giriniz" autocomplete="username" required minlength="2" maxlength="40" /></div>' +
-            '<div class="field"><label for="setup-pass">Yönetici Şifresi</label><input class="input" id="setup-pass" type="password" placeholder="En az 4 karakter" autocomplete="new-password" required minlength="4" maxlength="80" /></div>' +
-            '<button type="submit" class="btn btn-primary">Yönetici Hesabını Oluştur ve Giriş Yap</button>' +
+            '<section class="panel stack">' +
+            '<div class="row-wrap" style="justify-content:space-between;">' +
+            '<div><div style="font-size:13px;color:var(--ink-muted);">Sitede Aktif Süreniz</div><div style="font-size:22px;font-weight:700;color:var(--navy);">' + esc(formatDurationTr(state.currentUser.total_active_seconds)) + '</div></div>' +
+            '<div class="row-wrap">' +
+            '<button type="button" class="btn btn-primary btn-sm" data-nav="odevler">Ödevlerim</button>' +
+            '<button type="button" class="btn btn-sm" data-nav="mesajlar">Mesajlarım</button>' +
+            '</div>' +
+            '</div>' +
+            '</section>' +
+            '<section class="panel stack">' +
+            '<h3 style="font-size:15.5px;font-weight:700;">Parolamı Değiştir</h3>' +
+            '<form id="form-change-cred" class="row-wrap" style="align-items:flex-end;">' +
+            '<div class="field" style="flex:1;min-width:200px;"><label for="new-adm-pass">Yeni Parola</label><input class="input" id="new-adm-pass" type="password" placeholder="En az 4 karakter" autocomplete="new-password" required minlength="4" maxlength="100" /></div>' +
+            '<button type="submit" class="btn btn-primary btn-sm">Güncelle</button>' +
+            '</form>' +
+            '</section>' +
+            '</div>'
+          );
+        }
+
+        var sbWarn = (!state.supabaseLoading && !state.supabaseReady)
+          ? '<div class="sb-banner"><span>Henüz veritabanı kurulumu tamamlanmamış. Lütfen <strong>supabase_schema.sql</strong> dosyasını Supabase SQL Editor\'de çalıştırınız.</span></div>'
+          : '';
+
+        var tabs = (
+          '<div class="auth-tabs" role="tablist">' +
+          '<button type="button" class="auth-tab' + (state.authTab === 'login' ? ' active' : '') + '" data-auth-tab="login">Giriş Yap</button>' +
+          '<button type="button" class="auth-tab' + (state.authTab === 'register' ? ' active' : '') + '" data-auth-tab="register">Öğrenci Kayıt Ol</button>' +
+          '</div>'
+        );
+
+        if (state.authTab === 'register') {
+          return (
+            '<div class="stack" style="max-width:500px;">' +
+            '<div class="view-header"><div><h2 class="view-title">Öğrenci Kaydı</h2><p class="view-subtitle">Sadece kullanıcı adı ve parola belirleyerek kayıt olun.</p></div></div>' +
+            sbWarn +
+            msgHtml +
+            tabs +
+            '<form id="form-student-register" class="panel stack">' +
+            '<div class="field"><label for="reg-user">Kullanıcı Adı</label><input class="input" id="reg-user" type="text" placeholder="Boşluksuz kullanıcı adı (2-30 karakter)" autocomplete="username" required minlength="2" maxlength="30" /></div>' +
+            '<div class="field"><label for="reg-pass">Parola</label><input class="input" id="reg-pass" type="password" placeholder="En az 4 karakter" autocomplete="new-password" required minlength="4" maxlength="100" /></div>' +
+            '<button type="submit" class="btn btn-primary">Kayıt Ol ve Girişe Geç</button>' +
             '</form>' +
             '</div>'
           );
@@ -3216,12 +5585,15 @@
 
         return (
           '<div class="stack" style="max-width:500px;">' +
-          '<div class="view-header"><div><h2 class="view-title">Yönetici Girişi</h2><p class="view-subtitle">Oyun, ödev, devamsızlık, plan ve kaynak eklemek için giriş yapınız.</p></div></div>' +
+          '<div class="view-header"><div><h2 class="view-title">Giriş Yap</h2><p class="view-subtitle">Öğretmen (yönetici) ve kayıtlı öğrenci giriş ekranı</p></div></div>' +
+          sbWarn +
           msgHtml +
-          '<form id="form-admin-login" class="panel stack">' +
-          '<div class="field"><label for="login-user">Kullanıcı Adı</label><input class="input" id="login-user" type="text" autocomplete="username" required /></div>' +
-          '<div class="field"><label for="login-pass">Şifre</label><input class="input" id="login-pass" type="password" autocomplete="current-password" required /></div>' +
+          tabs +
+          '<form id="form-sb-login" class="panel stack">' +
+          '<div class="field"><label for="login-user">Kullanıcı Adı</label><input class="input" id="login-user" type="text" placeholder="Kullanıcı adınız" autocomplete="username" required minlength="2" maxlength="30" /></div>' +
+          '<div class="field"><label for="login-pass">Parola</label><input class="input" id="login-pass" type="password" placeholder="Parolanız" autocomplete="current-password" required minlength="4" maxlength="100" /></div>' +
           '<button type="submit" class="btn btn-primary">Giriş Yap</button>' +
+          '<p style="font-size:12.5px;color:var(--ink-muted);margin:0;">Öğrenci olarak kayıtlı değilseniz yukarıdaki <strong>Öğrenci Kayıt Ol</strong> sekmesinden hesabınızı oluşturabilirsiniz.</p>' +
           '</form>' +
           '</div>'
         );
@@ -3233,17 +5605,146 @@
           case 'odevler': return renderHomeworkView();
           case 'planlar': return renderPlansView();
           case 'kaynaklar': return renderResourcesView();
+          case 'mesajlar': return renderMessagesView();
+          case 'ogrenciler': return renderStudentsMonitorView();
           case 'soz': return renderPickerView();
           case 'admin': return renderAdminView();
           default: return renderOverview();
         }
       }
 
+      function renderWelcomeGate() {
+        var sbWarn = (!state.supabaseLoading && !state.supabaseReady)
+          ? '<div class="sb-banner"><span>Veritabanı kurulumu için <strong>supabase_schema.sql</strong> dosyasını Supabase SQL Editor\'de çalıştırınız.</span></div>'
+          : '';
+
+        var msgHtml = state.adminMessage
+          ? '<div class="notice ' + (state.adminMessageType === 'error' ? 'notice-error' : 'notice-ok') + '">' + esc(state.adminMessage) + '</div>'
+          : '';
+
+        var contentHtml = '';
+        if (!state.entryRole) {
+          contentHtml =
+            '<div class="gate-choices">' +
+            '<button type="button" class="gate-choice-card gate-choice-student" data-entry-role="student">' +
+            '<span class="gate-card-icon">' + ICONS.book + '</span>' +
+            '<h2 class="gate-card-title">Öğrenci Girişi</h2>' +
+            '<p class="gate-card-desc">Ödevlerini görüntüle, dosya veya metin ile teslim et, öğretmen ve arkadaşlarınla mesajlaş, oyunlara ulaş.</p>' +
+            '<span class="gate-card-cta">Öğrenci Olarak Devam Et</span>' +
+            '</button>' +
+            '<button type="button" class="gate-choice-card gate-choice-teacher" data-entry-role="teacher">' +
+            '<span class="gate-card-icon">' + ICONS.shield + '</span>' +
+            '<h2 class="gate-card-title">Öğretmen Girişi</h2>' +
+            '<p class="gate-card-desc">Yönetim panelinden oyun, ödev, ders planı, kaynak ve yoklama ekle; kayıtlı öğrencileri ve mesajları takip et.</p>' +
+            '<span class="gate-card-cta">Öğretmen Olarak Giriş Yap</span>' +
+            '</button>' +
+            '</div>';
+        } else if (state.entryRole === 'student') {
+          var tabs = (
+            '<div class="auth-tabs" role="tablist" style="align-self:center;">' +
+            '<button type="button" class="auth-tab' + (state.authTab === 'login' ? ' active' : '') + '" data-auth-tab="login">Giriş Yap</button>' +
+            '<button type="button" class="auth-tab' + (state.authTab === 'register' ? ' active' : '') + '" data-auth-tab="register">Kayıt Ol</button>' +
+            '</div>'
+          );
+
+          var studentForm = state.authTab === 'register'
+            ? (
+              '<form id="form-student-register" class="stack" style="gap:12px;">' +
+              '<div class="field"><label for="reg-user">Kullanıcı Adı</label><input class="input" id="reg-user" type="text" placeholder="Boşluksuz kullanıcı adı (2-30 karakter)" autocomplete="username" required minlength="2" maxlength="30" /></div>' +
+              '<div class="field"><label for="reg-pass">Parola</label><input class="input" id="reg-pass" type="password" placeholder="En az 4 karakter" autocomplete="new-password" required minlength="4" maxlength="100" /></div>' +
+              '<button type="submit" class="btn btn-primary" style="width:100%;">Kayıt Ol ve Girişe Geç</button>' +
+              '</form>'
+            )
+            : (
+              '<form id="form-sb-login" class="stack" style="gap:12px;">' +
+              '<div class="field"><label for="login-user">Kullanıcı Adı</label><input class="input" id="login-user" type="text" placeholder="Kullanıcı adınız" autocomplete="username" required minlength="2" maxlength="30" /></div>' +
+              '<div class="field"><label for="login-pass">Parola</label><input class="input" id="login-pass" type="password" placeholder="Parolanız" autocomplete="current-password" required minlength="4" maxlength="100" /></div>' +
+              '<button type="submit" class="btn btn-primary" style="width:100%;">Giriş Yap</button>' +
+              '<p style="font-size:12.5px;color:var(--ink-muted);margin:0;text-align:center;">Kayıtlı değilseniz yukarıdaki <strong>Kayıt Ol</strong> sekmesinden yalnızca kullanıcı adı ve parola ile kayıt olabilirsiniz.</p>' +
+              '</form>'
+            );
+
+          contentHtml =
+            '<div class="gate-form-wrap">' +
+            '<div class="gate-form-header">' +
+            '<h2 class="gate-card-title" style="font-size:21px;">Öğrenci Girişi</h2>' +
+            '<button type="button" class="btn btn-sm" data-entry-role="">← Giriş Seçimine Dön</button>' +
+            '</div>' +
+            tabs +
+            studentForm +
+            '</div>';
+        } else {
+          contentHtml =
+            '<div class="gate-form-wrap">' +
+            '<div class="gate-form-header">' +
+            '<h2 class="gate-card-title" style="font-size:21px;">Öğretmen Girişi</h2>' +
+            '<button type="button" class="btn btn-sm" data-entry-role="">← Giriş Seçimine Dön</button>' +
+            '</div>' +
+            '<form id="form-sb-login" class="stack" style="gap:12px;">' +
+            '<div class="field"><label for="login-user">Kullanıcı Adı</label><input class="input" id="login-user" type="text" placeholder="Kullanıcı adınız" autocomplete="username" required minlength="2" maxlength="30" /></div>' +
+            '<div class="field"><label for="login-pass">Parola</label><input class="input" id="login-pass" type="password" placeholder="Parolanız" autocomplete="current-password" required minlength="4" maxlength="100" /></div>' +
+            '<button type="submit" class="btn btn-primary" style="width:100%;background:var(--navy);border-color:var(--navy);">Öğretmen Girişi Yap</button>' +
+            '</form>' +
+            '</div>';
+        }
+
+        return (
+          '<main class="gate-screen" aria-label="Portal giriş seçimi">' +
+          '<div class="gate-shell">' +
+          '<section class="gate-hero">' +
+          renderWavingFlag() +
+          '<h1 class="gate-title">Burak Turgut Öğretmen Portalı</h1>' +
+          '<p class="gate-subtitle">Devam etmek için giriş türünü seçiniz</p>' +
+          '</section>' +
+          '<div class="gate-body">' +
+          sbWarn +
+          msgHtml +
+          contentHtml +
+          '<div class="gate-quote">' +
+          '<em>“' + esc(state.quote.text) + '”</em><br />' +
+          '<span>' + esc(state.quote.author) + (state.quote.work ? (' · ' + esc(state.quote.work)) : '') + '</span>' +
+          '</div>' +
+          '</div>' +
+          '</div>' +
+          '<div id="portal-toast" class="toast" role="status" aria-live="polite"></div>' +
+          '</main>'
+        );
+      }
+
+      function renderSqlOverlay() {
+        var btn = '<button type="button" class="sql-fab" id="btn-open-sql" aria-label="SQL kodunu aç">SQL Kodu</button>';
+        if (!state.sqlModalOpen) return btn;
+        return btn +
+          '<div class="sql-backdrop" id="sql-backdrop">' +
+          '<section class="sql-dialog" role="dialog" aria-modal="true" aria-label="Supabase SQL Kodu">' +
+          '<div class="sql-dialog-head">' +
+          '<div><strong style="font-size:16px;">Supabase SQL Kodu</strong><div style="font-size:12px;color:#CFE9E8;">SQL Editor → New Query içine yapıştırıp Run düğmesine basın</div></div>' +
+          '<button type="button" class="pengu-close" id="btn-close-sql" aria-label="Kapat">&times;</button>' +
+          '</div>' +
+          '<div class="sql-dialog-body">' +
+          '<div class="row-wrap" style="justify-content:space-between;">' +
+          '<span style="font-size:13px;color:var(--ink-secondary);">Tüm kodu tek tıkla kopyalayabilirsiniz (işiniz bitince bu butonu kaldırabiliriz).</span>' +
+          '<button type="button" class="btn btn-primary btn-sm" id="btn-copy-sql">' + (state.sqlCopied ? 'Kopyalandı!' : 'Tümünü Kopyala') + '</button>' +
+          '</div>' +
+          '<textarea id="sql-modal-textarea" class="sql-textarea" readonly spellcheck="false"></textarea>' +
+          '</div>' +
+          '</section>' +
+          '</div>';
+      }
+
       function render() {
         var root = document.getElementById('portal-root');
         if (!root) return;
 
-        var modeText = state.isAdmin ? 'Yönetici Modu Açık' : 'Öğrenci Görünümü (Salt Okunur)';
+        if (!state.currentUser) {
+          root.innerHTML = renderWelcomeGate() + renderSqlOverlay();
+          bindEvents();
+          return;
+        }
+
+        var modeText = state.isAdmin
+          ? ('Yönetici Modu (@' + (state.adminUser || 'burak') + ')')
+          : ('Öğrenci (@' + state.currentUser.username + ')');
         var modeCls = state.isAdmin ? 'mode-indicator admin' : 'mode-indicator';
 
         root.innerHTML =
@@ -3255,7 +5756,7 @@
           '</button>' +
           '<div class="mobile-brand">Burak Turgut Portalı</div>' +
           '</div>' +
-          '<button type="button" class="btn btn-sm" data-nav="admin">' + (state.isAdmin ? 'Yönetim' : 'Giriş') + '</button>' +
+          '<button type="button" class="btn btn-sm" data-nav="admin">' + (state.isAdmin ? 'Yönetim' : 'Hesabım') + '</button>' +
           '</header>' +
           '<div class="drawer-backdrop' + (state.mobileMenuOpen ? ' open' : '') + '" id="drawer-backdrop"></div>' +
           '<div class="portal-shell">' +
@@ -3275,6 +5776,7 @@
           renderSidebarRight() +
           '</div>' +
           renderPenguPanel() +
+          renderSqlOverlay() +
           '<div id="portal-toast" class="toast" role="status" aria-live="polite"></div>';
 
         updateClockHands();
@@ -3331,10 +5833,45 @@
         // Navigation
         document.querySelectorAll('[data-nav]').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            state.activeView = btn.getAttribute('data-nav');
+            var nextView = btn.getAttribute('data-nav');
+            state.activeView = nextView;
             state.mobileMenuOpen = false;
             state.adminMessage = '';
+            state.msgNotice = '';
+            state.hwNotice = '';
+            if (state.currentUser && state.currentUser.role === 'student') {
+              logStudentActivity('sayfa_goruntuleme', nextView, 'Menü sayfası açıldı');
+            }
+            if (nextView === 'mesajlar' && state.currentUser && state.supabaseReady) {
+              loadMessages();
+              if (state.isAdmin) loadAdminStudents();
+            } else if (nextView === 'ogrenciler' && state.isAdmin && state.supabaseReady) {
+              loadAdminStudents();
+              loadAdminStudentActivity(state.selectedStudentId);
+            } else if (nextView === 'odevler' && state.supabaseReady) {
+              loadSupabaseHomeworks().then(render);
+            }
             render();
+          });
+        });
+
+        // Student click logging on games and Google Calendar links
+        document.querySelectorAll('[data-game-click]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            logStudentActivity('oyun_tiklama', link.getAttribute('data-game-click') || 'Oyun', 'Oyun bağlantısı açıldı');
+          });
+        });
+
+        document.querySelectorAll('[data-cal-click]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            logStudentActivity('takvim_ekleme', link.getAttribute('data-cal-click') || 'Ödev', 'Google Takvime Ekle tıklandı');
+          });
+        });
+
+        // Safe authorized file downloads
+        document.querySelectorAll('[data-download-file]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            downloadPortalFile(btn.getAttribute('data-download-file'), btn.getAttribute('data-file-name'));
           });
         });
 
@@ -3522,7 +6059,15 @@
           });
         });
 
-        // Homework CRUD
+        // Homework CRUD (Supabase file + deadline + grading, fallback local when SQL not run)
+        var refreshHwBtn = document.getElementById('btn-refresh-hw');
+        if (refreshHwBtn) refreshHwBtn.addEventListener('click', function () {
+          loadSupabaseHomeworks().then(function () {
+            showToast('Ödevler yenilendi.');
+            render();
+          });
+        });
+
         var addHwForm = document.getElementById('form-add-hw');
         if (addHwForm) addHwForm.addEventListener('submit', function (e) {
           e.preventDefault();
@@ -3530,22 +6075,151 @@
           var title = document.getElementById('hw-title').value.trim();
           var subject = document.getElementById('hw-subject').value.trim() || 'Genel';
           var dueDate = document.getElementById('hw-date').value;
-          var dueTime = document.getElementById('hw-time').value || '18:00';
+          var dueTime = document.getElementById('hw-time').value || '23:59';
           var description = document.getElementById('hw-desc').value.trim();
-          if (!title || !dueDate) return;
-          state.data.homeworks.unshift({
-            id: makeId('hw'),
-            title: title,
-            subject: subject,
-            dueDate: dueDate,
-            dueTime: dueTime,
-            description: description,
-            weekKey: state.selectedWeek,
-            createdAt: new Date().toISOString()
+          var fileInput = document.getElementById('hw-file');
+          var file = fileInput && fileInput.files && fileInput.files[0];
+          if (!title) return;
+
+          if (state.supabaseReady && state.sessionToken) {
+            validateAndReadFile(file).then(function (f) {
+              var deadlineIso = dueDate ? toIsoFromDateAndTime(dueDate, dueTime) : null;
+              return sbRpc('portal_create_homework', {
+                p_token: state.sessionToken,
+                p_title: title,
+                p_subject: subject,
+                p_description: description,
+                p_deadline_at: deadlineIso,
+                p_file_name: f ? f.name : null,
+                p_file_mime: f ? f.mime : null,
+                p_file_base64: f ? f.base64 : null
+              });
+            }).then(function () {
+              state.hwNotice = 'Ödev veritabanına kaydedildi ve yayınlandı.';
+              state.hwNoticeType = 'ok';
+              showToast('Ödev yayınlandı.');
+              return loadSupabaseHomeworks();
+            }).then(render).catch(function (err) {
+              state.hwNotice = err.message || 'Ödev kaydedilemedi.';
+              state.hwNoticeType = 'error';
+              render();
+            });
+          } else {
+            state.data.homeworks.unshift({
+              id: makeId('hw'),
+              title: title,
+              subject: subject,
+              dueDate: dueDate || '2026-12-25',
+              dueTime: dueTime,
+              description: description,
+              weekKey: state.selectedWeek,
+              createdAt: new Date().toISOString()
+            });
+            saveData();
+            showToast('Ödev yayınlandı.');
+            render();
+          }
+        });
+
+        document.querySelectorAll('[data-toggle-hw]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (!state.isAdmin || !state.sessionToken) return;
+            var hwId = btn.getAttribute('data-toggle-hw');
+            var nextActive = btn.getAttribute('data-hw-next') === '1';
+            sbRpc('portal_toggle_homework', {
+              p_token: state.sessionToken,
+              p_homework_id: hwId,
+              p_is_active: nextActive
+            }).then(function () {
+              showToast(nextActive ? 'Ödev aktif yapıldı.' : 'Ödev pasif yapıldı.');
+              return loadSupabaseHomeworks();
+            }).then(render).catch(function (err) {
+              showToast(err.message || 'Durum güncellenemedi.');
+            });
           });
-          saveData();
-          showToast('Ödev yayınlandı.');
-          render();
+        });
+
+        document.querySelectorAll('[data-del-dbhw]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (!state.isAdmin || !state.sessionToken) return;
+            var hwId = btn.getAttribute('data-del-dbhw');
+            sbRpc('portal_delete_homework', {
+              p_token: state.sessionToken,
+              p_homework_id: hwId
+            }).then(function () {
+              if (state.expandedHwId === hwId) state.expandedHwId = null;
+              showToast('Ödev silindi.');
+              return loadSupabaseHomeworks();
+            }).then(render).catch(function (err) {
+              showToast(err.message || 'Ödev silinemedi.');
+            });
+          });
+        });
+
+        document.querySelectorAll('[data-view-subs]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var hwId = btn.getAttribute('data-view-subs');
+            if (state.expandedHwId === hwId) {
+              state.expandedHwId = null;
+              render();
+            } else {
+              loadHomeworkSubmissions(hwId);
+            }
+          });
+        });
+
+        document.querySelectorAll('[data-submit-hw]').forEach(function (form) {
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!state.sessionToken || !state.currentUser || state.currentUser.role !== 'student') return;
+            var hwId = form.getAttribute('data-submit-hw');
+            var body = form.querySelector('[name="body"]').value.trim();
+            var fi = form.querySelector('[name="file"]');
+            var file = fi && fi.files && fi.files[0];
+
+            validateAndReadFile(file).then(function (f) {
+              return sbRpc('portal_submit_homework', {
+                p_token: state.sessionToken,
+                p_homework_id: hwId,
+                p_body: body,
+                p_file_name: f ? f.name : null,
+                p_file_mime: f ? f.mime : null,
+                p_file_base64: f ? f.base64 : null
+              });
+            }).then(function () {
+              state.hwNotice = 'Ödev tesliminiz başarıyla kaydedildi!';
+              state.hwNoticeType = 'ok';
+              showToast('Ödev teslim edildi.');
+              return loadSupabaseHomeworks();
+            }).then(render).catch(function (err) {
+              state.hwNotice = err.message || 'Ödev teslim edilemedi.';
+              state.hwNoticeType = 'error';
+              render();
+            });
+          });
+        });
+
+        document.querySelectorAll('[data-grade-form]').forEach(function (form) {
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!state.isAdmin || !state.sessionToken) return;
+            var subId = form.getAttribute('data-grade-form');
+            var hwId = form.getAttribute('data-hw-id');
+            var gRaw = form.querySelector('[name="grade"]').value.trim();
+            var feedback = form.querySelector('[name="feedback"]').value.trim();
+            var gradeVal = gRaw === '' ? null : Number(gRaw);
+            sbRpc('portal_admin_grade_submission', {
+              p_token: state.sessionToken,
+              p_submission_id: subId,
+              p_grade: gradeVal,
+              p_feedback: feedback
+            }).then(function () {
+              showToast('Değerlendirme ve not kaydedildi.');
+              return loadHomeworkSubmissions(hwId);
+            }).catch(function (err) {
+              showToast(err.message || 'Not kaydedilemedi.');
+            });
+          });
         });
 
         document.querySelectorAll('[data-del-hw]').forEach(function (btn) {
@@ -3740,58 +6414,253 @@
           });
         });
 
-        // Admin Auth Forms
-        var setupForm = document.getElementById('form-admin-setup');
-        if (setupForm) setupForm.addEventListener('submit', function (e) {
+        // Messaging events
+        document.querySelectorAll('[data-msg-tab]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.msgTab = btn.getAttribute('data-msg-tab');
+            loadMessages();
+          });
+        });
+
+        document.querySelectorAll('[data-pick-recipient]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.msgRecipient = btn.getAttribute('data-pick-recipient') || '';
+            var inp = document.getElementById('msg-recipient');
+            if (inp) {
+              inp.value = state.msgRecipient;
+              var body = document.getElementById('msg-body');
+              if (body) body.focus();
+            } else {
+              render();
+            }
+          });
+        });
+
+        var refreshMsgsBtn = document.getElementById('btn-refresh-msgs');
+        if (refreshMsgsBtn) refreshMsgsBtn.addEventListener('click', function () {
+          loadMessages();
+          showToast('Mesajlar yenilendi.');
+        });
+
+        var sendMsgForm = document.getElementById('form-send-msg');
+        if (sendMsgForm) sendMsgForm.addEventListener('submit', function (e) {
           e.preventDefault();
-          var u = document.getElementById('setup-user').value.trim();
-          var p = document.getElementById('setup-pass').value;
-          if (u.length < 2 || p.length < 4) {
-            state.adminMessage = 'Kullanıcı adı en az 2, şifre en az 4 karakter olmalıdır.';
-            state.adminMessageType = 'error';
-            render();
-            return;
-          }
-          var salt = Math.random().toString(36).slice(2) + Date.now().toString(36);
-          computeSaltedHash(p, salt).then(function (hash) {
-            saveAdminCred({ username: u, salt: salt, hash: hash });
-            state.isAdmin = true;
-            state.adminUser = u;
-            state.adminMessage = 'Yönetici hesabı oluşturuldu ve giriş yapıldı.';
-            state.adminMessageType = 'ok';
-            showToast('Hoş geldiniz, ' + u);
+          if (!state.sessionToken) return;
+          var recipient = document.getElementById('msg-recipient').value.trim();
+          var body = document.getElementById('msg-body').value.trim();
+          var fi = document.getElementById('msg-file');
+          var file = fi && fi.files && fi.files[0];
+
+          validateAndReadFile(file).then(function (f) {
+            return sbRpc('portal_send_message', {
+              p_token: state.sessionToken,
+              p_recipient_username: recipient,
+              p_body: body,
+              p_file_name: f ? f.name : null,
+              p_file_mime: f ? f.mime : null,
+              p_file_base64: f ? f.base64 : null
+            });
+          }).then(function () {
+            state.msgRecipient = recipient;
+            state.msgNotice = 'Mesajınız @' + recipient + ' kullanıcısına gönderildi.';
+            state.msgNoticeType = 'ok';
+            showToast('Mesaj gönderildi.');
+            return loadMessages();
+          }).catch(function (err) {
+            state.msgNotice = err.message || 'Mesaj gönderilemedi.';
+            state.msgNoticeType = 'error';
             render();
           });
         });
 
-        var loginForm = document.getElementById('form-admin-login');
-        if (loginForm) loginForm.addEventListener('submit', function (e) {
+        // Student monitoring events (Admin)
+        var refreshStudentsBtn = document.getElementById('btn-refresh-students');
+        if (refreshStudentsBtn) refreshStudentsBtn.addEventListener('click', function () {
+          loadAdminStudents();
+          loadAdminStudentActivity(state.selectedStudentId);
+          showToast('Öğrenci verileri yenilendi.');
+        });
+
+        document.querySelectorAll('[data-filter-activity]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var sid = btn.getAttribute('data-filter-activity') || null;
+            loadAdminStudentActivity(sid);
+          });
+        });
+
+        document.querySelectorAll('[data-msg-student]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.msgRecipient = btn.getAttribute('data-msg-student') || '';
+            state.activeView = 'mesajlar';
+            loadMessages();
+            render();
+          });
+        });
+
+        // Temporary SQL Code Modal events
+        var openSqlBtn = document.getElementById('btn-open-sql');
+        if (openSqlBtn) openSqlBtn.addEventListener('click', function () {
+          state.sqlModalOpen = true;
+          state.sqlCopied = false;
+          render();
+          var ta = document.getElementById('sql-modal-textarea');
+          var src = document.getElementById('supabase-sql-source');
+          if (ta && src) ta.value = String(src.textContent || '').trim();
+        });
+
+        var closeSqlBtn = document.getElementById('btn-close-sql');
+        if (closeSqlBtn) closeSqlBtn.addEventListener('click', function () {
+          state.sqlModalOpen = false;
+          render();
+        });
+
+        var sqlBackdrop = document.getElementById('sql-backdrop');
+        if (sqlBackdrop) sqlBackdrop.addEventListener('click', function (e) {
+          if (e.target === sqlBackdrop) {
+            state.sqlModalOpen = false;
+            render();
+          }
+        });
+
+        var copySqlBtn = document.getElementById('btn-copy-sql');
+        if (copySqlBtn) copySqlBtn.addEventListener('click', function () {
+          var ta = document.getElementById('sql-modal-textarea');
+          if (!ta) return;
+          var txt = ta.value;
+          function done() {
+            state.sqlCopied = true;
+            copySqlBtn.textContent = 'Kopyalandı!';
+            showToast('SQL kodu panoya kopyalandı.');
+          }
+          function fallback() {
+            ta.select();
+            ta.setSelectionRange(0, txt.length);
+            try { document.execCommand('copy'); } catch (e) {}
+            done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(txt).then(done).catch(fallback);
+          } else {
+            fallback();
+          }
+        });
+
+        var sqlTaEl = document.getElementById('sql-modal-textarea');
+        var sqlSrcEl = document.getElementById('supabase-sql-source');
+        if (sqlTaEl && sqlSrcEl && !sqlTaEl.value) {
+          sqlTaEl.value = String(sqlSrcEl.textContent || '').trim();
+        }
+
+        // Welcome Gate role selection
+        document.querySelectorAll('[data-entry-role]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var nextRole = btn.getAttribute('data-entry-role') || null;
+            state.entryRole = nextRole;
+            state.authTab = 'login';
+            state.adminMessage = '';
+            render();
+            if (nextRole) {
+              var uInp = document.getElementById('login-user');
+              if (uInp) uInp.focus();
+            }
+          });
+        });
+
+        // Supabase Auth Forms (Login / Register — username + password only)
+        document.querySelectorAll('[data-auth-tab]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.authTab = btn.getAttribute('data-auth-tab') || 'login';
+            state.adminMessage = '';
+            render();
+          });
+        });
+
+        var regForm = document.getElementById('form-student-register');
+        if (regForm) regForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var u = document.getElementById('reg-user').value.trim();
+          var p = document.getElementById('reg-pass').value;
+          sbRpc('portal_register_student', { p_username: u, p_password: p })
+            .then(function (res) {
+              state.supabaseReady = true;
+              state.supabaseError = '';
+              state.authTab = 'login';
+              state.adminMessage = (res && res.message) || 'Kayıt başarılı! Şimdi giriş yapabilirsiniz.';
+              state.adminMessageType = 'ok';
+              showToast('Kayıt tamamlandı, giriş ekranına yönlendirildiniz.');
+              render();
+            })
+            .catch(function (err) {
+              state.adminMessage = err.message || 'Kayıt tamamlanamadı.';
+              state.adminMessageType = 'error';
+              render();
+            });
+        });
+
+        var sbLoginForm = document.getElementById('form-sb-login');
+        if (sbLoginForm) sbLoginForm.addEventListener('submit', function (e) {
           e.preventDefault();
           var u = document.getElementById('login-user').value.trim();
           var p = document.getElementById('login-pass').value;
-          var cred = loadAdminCred();
-          if (!cred) { render(); return; }
-          verifySaltedHash(p, cred.salt, cred.hash).then(function (ok) {
-            if (ok && u === cred.username) {
-              state.isAdmin = true;
-              state.adminUser = cred.username;
-              state.adminMessage = 'Yönetici girişi başarılı.';
+          sbRpc('portal_login', { p_username: u, p_password: p })
+            .then(function (res) {
+              state.supabaseReady = true;
+              state.supabaseError = '';
+              if (state.entryRole === 'teacher' && (!res.user || res.user.role !== 'admin')) {
+                if (res.token) sbRpc('portal_logout', { p_token: res.token }).catch(function () {});
+                state.adminMessage = 'Bu hesap öğretmen hesabı değil. Lütfen Öğrenci Girişi bölümünü kullanınız.';
+                state.adminMessageType = 'error';
+                render();
+                return;
+              }
+              state.sessionToken = res.token;
+              state.currentUser = res.user;
+              state.isAdmin = (res.user && res.user.role === 'admin');
+              state.adminUser = state.isAdmin ? res.user.username : null;
+              state.activeView = 'genel';
+              state.adminMessage = state.isAdmin ? 'Yönetici girişi başarılı.' : ('Hoş geldin, @' + res.user.username + '!');
               state.adminMessageType = 'ok';
-              showToast('Yönetici modu aktif.');
-            } else {
-              state.adminMessage = 'Kullanıcı adı veya şifre hatalı.';
+              showToast(state.isAdmin ? 'Öğretmen modu aktif.' : 'Hoş geldin, ' + res.user.username + '!');
+              if (res.user && res.user.role === 'student') {
+                startHeartbeat();
+              }
+              return loadPublicStateFromSupabase().then(function () {
+                if (state.isAdmin) {
+                  loadAdminStudents();
+                  loadAdminStudentActivity(null);
+                }
+                render();
+              });
+            })
+            .catch(function (err) {
+              state.adminMessage = err.message || 'Kullanıcı adı veya parola hatalı.';
               state.adminMessageType = 'error';
-            }
-            render();
-          });
+              render();
+            });
         });
 
         var logoutBtn = document.getElementById('btn-admin-logout');
         if (logoutBtn) logoutBtn.addEventListener('click', function () {
+          var tok = state.sessionToken;
+          stopHeartbeat();
+          state.sessionToken = null;
+          state.currentUser = null;
+          state.entryRole = null;
+          state.authTab = 'login';
           state.isAdmin = false;
           state.adminUser = null;
+          state.activeView = 'genel';
+          state.messages = [];
+          state.adminStudents = [];
+          state.adminActivity = [];
+          state.hwSubmissions = {};
+          state.expandedHwId = null;
+          state.penguOpen = false;
           state.adminMessage = 'Oturum güvenli şekilde kapatıldı.';
           state.adminMessageType = 'ok';
+          if (tok && state.supabaseReady) {
+            sbRpc('portal_logout', { p_token: tok }).catch(function () {});
+          }
           showToast('Çıkış yapıldı.');
           render();
         });
@@ -3799,19 +6668,21 @@
         var changeCredForm = document.getElementById('form-change-cred');
         if (changeCredForm) changeCredForm.addEventListener('submit', function (e) {
           e.preventDefault();
-          if (!state.isAdmin) return;
-          var u = document.getElementById('new-adm-user').value.trim();
+          if (!state.sessionToken) return;
           var p = document.getElementById('new-adm-pass').value;
-          if (u.length < 2 || p.length < 4) return;
-          var salt = Math.random().toString(36).slice(2) + Date.now().toString(36);
-          computeSaltedHash(p, salt).then(function (hash) {
-            saveAdminCred({ username: u, salt: salt, hash: hash });
-            state.adminUser = u;
-            state.adminMessage = 'Yönetici bilgileri güncellendi.';
-            state.adminMessageType = 'ok';
-            showToast('Bilgiler güncellendi.');
-            render();
-          });
+          if (p.length < 4) return;
+          sbRpc('portal_change_password', { p_token: state.sessionToken, p_new_password: p })
+            .then(function () {
+              state.adminMessage = 'Parolanız veritabanında güncellendi.';
+              state.adminMessageType = 'ok';
+              showToast('Parola güncellendi.');
+              render();
+            })
+            .catch(function (err) {
+              state.adminMessage = err.message || 'Parola güncellenemedi.';
+              state.adminMessageType = 'error';
+              render();
+            });
         });
 
         // Backup & Reset
@@ -3871,6 +6742,7 @@
           render();
           if (state.clockTimer) clearInterval(state.clockTimer);
           state.clockTimer = setInterval(updateClockHands, 1000);
+          loadPublicStateFromSupabase();
         } catch (err) {
           var root = document.getElementById('portal-root');
           if (root) {
